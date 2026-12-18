@@ -5,9 +5,9 @@
 @font-face {
   font-family: 'Equateur UA';
   src:
-    url('fonts/EquateurUA/EquateurUA-Regular.woff2') format('woff2'),
-    url('fonts/EquateurUA/EquateurUA-Regular.woff') format('woff'),
-    url('fonts/EquateurUA/EquateurUA-Regular.ttf') format('truetype');
+    url('fonts/equateur-ua/equateur-ua-regular.woff2') format('woff2'),
+    url('fonts/equateur-ua/equateur-ua-regular.woff') format('woff'),
+    url('fonts/equateur-ua/equateur-ua-regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -15,7 +15,7 @@
 
 @font-face {
   font-family: 'Cormorant Infant';
-  src: url('fonts/CormorantInfant/CormorantInfant-SemiBold.ttf') format('truetype');
+  src: url('fonts/cormorant-infant/cormorant-infant-semi-bold.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -23,7 +23,7 @@
 
 @font-face {
   font-family: 'Cormorant Infant';
-  src: url('fonts/CormorantInfant/CormorantInfant-Bold.ttf') format('truetype');
+  src: url('fonts/cormorant-infant/cormorant-infant-bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -31,7 +31,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: url('fonts/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  src: url('fonts/inter/inter-variable.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -39,7 +39,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: url('fonts/Inter/Inter-Italic-VariableFont_opsz,wght.ttf') format('truetype');
+  src: url('fonts/inter/inter-italic-variable.ttf') format('truetype');
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -48,9 +48,9 @@
 @font-face {
   font-family: 'KyivType Sans Contrast';
   src:
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold2.woff2') format('woff2'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold2.woff') format('woff'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold2.ttf') format('truetype');
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold2.woff2') format('woff2'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold2.woff') format('woff'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold2.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -59,9 +59,9 @@
 @font-face {
   font-family: 'KyivType Sans Display';
   src:
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold3.woff2') format('woff2'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold3.woff') format('woff'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold3.ttf') format('truetype');
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold3.woff2') format('woff2'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold3.woff') format('woff'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold3.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -70,9 +70,9 @@
 @font-face {
   font-family: 'KyivType Sans';
   src:
-    url('fonts/KyivTypeSans/KyivTypeSans-Light.woff2') format('woff2'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Light.woff') format('woff'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Light.ttf') format('truetype');
+    url('fonts/kyiv-type-sans/kyiv-type-sans-light.woff2') format('woff2'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-light.woff') format('woff'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-light.ttf') format('truetype');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -81,9 +81,9 @@
 @font-face {
   font-family: 'KyivType Sans';
   src:
-    url('fonts/KyivTypeSans/KyivTypeSans-Regular.woff2') format('woff2'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Regular.woff') format('woff'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Regular.ttf') format('truetype');
+    url('fonts/kyiv-type-sans/kyiv-type-sans-regular.woff2') format('woff2'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-regular.woff') format('woff'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -92,9 +92,9 @@
 @font-face {
   font-family: 'KyivType Sans';
   src:
-    url('fonts/KyivTypeSans/KyivTypeSans-Medium.woff2') format('woff2'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Medium.woff') format('woff'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Medium.ttf') format('truetype');
+    url('fonts/kyiv-type-sans/kyiv-type-sans-medium.woff2') format('woff2'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-medium.woff') format('woff'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -103,9 +103,9 @@
 @font-face {
   font-family: 'KyivType Sans';
   src:
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold.woff2') format('woff2'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold.woff') format('woff'),
-    url('fonts/KyivTypeSans/KyivTypeSans-Bold.ttf') format('truetype');
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold.woff2') format('woff2'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold.woff') format('woff'),
+    url('fonts/kyiv-type-sans/kyiv-type-sans-bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -114,9 +114,9 @@
 @font-face {
   font-family: 'Orchidea Pro';
   src:
-    url('fonts/OrchideaPro/OrchideaPro-Medium.woff2') format('woff2'),
-    url('fonts/OrchideaPro/OrchideaPro-Medium.woff') format('woff'),
-    url('fonts/OrchideaPro/OrchideaPro-Medium.ttf') format('truetype');
+    url('fonts/orchidea-pro/orchidea-pro-medium.woff2') format('woff2'),
+    url('fonts/orchidea-pro/orchidea-pro-medium.woff') format('woff'),
+    url('fonts/orchidea-pro/orchidea-pro-medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -125,9 +125,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-ExtraLight.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-ExtraLight.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-ExtraLight.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-extra-light.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-extra-light.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-extra-light.ttf') format('truetype');
   font-weight: 200;
   font-style: normal;
   font-display: swap;
@@ -136,9 +136,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-Light.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-Light.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-Light.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-light.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-light.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-light.ttf') format('truetype');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -147,9 +147,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-LightItalic.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-LightItalic.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-LightItalic.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-light-italic.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-light-italic.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-light-italic.ttf') format('truetype');
   font-weight: 300;
   font-style: italic;
   font-display: swap;
@@ -158,9 +158,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-Regular.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-Regular.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-Regular.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-regular.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-regular.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -169,9 +169,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-Italic.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-Italic.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-Italic.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-italic.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-italic.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-italic.ttf') format('truetype');
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -180,9 +180,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-Medium.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-Medium.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-Medium.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-medium.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-medium.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -191,9 +191,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-SemiBold.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-SemiBold.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-SemiBold.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-semi-bold.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-semi-bold.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-semi-bold.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -202,9 +202,9 @@
 @font-face {
   font-family: 'Proba Pro';
   src:
-    url('fonts/ProbaPro/ProbaPro-Bold.woff2') format('woff2'),
-    url('fonts/ProbaPro/ProbaPro-Bold.woff') format('woff'),
-    url('fonts/ProbaPro/ProbaPro-Bold.ttf') format('truetype');
+    url('fonts/proba-pro/proba-pro-bold.woff2') format('woff2'),
+    url('fonts/proba-pro/proba-pro-bold.woff') format('woff'),
+    url('fonts/proba-pro/proba-pro-bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -212,7 +212,7 @@
 
 @font-face {
   font-family: 'Akt';
-  src: url('fonts/Akt/Akt-VariableFont_wght.ttf') format('truetype');
+  src: url('fonts/akt/akt-variable.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -220,7 +220,7 @@
 
 @font-face {
   font-family: 'Cormorant Garamond';
-  src: url('fonts/CormorantGaramond/CormorantGaramond-VariableFont_wght.ttf') format('truetype');
+  src: url('fonts/cormorant-garamond/cormorant-garamond-variable.ttf') format('truetype');
   font-weight: 300 700;
   font-style: normal;
   font-display: swap;
@@ -1188,7 +1188,7 @@ html[lang='en'] .case-card__title {
   background-color: #d8b58f;
   background-image:
     linear-gradient(rgba(232, 198, 160, 0.22), rgba(232, 198, 160, 0.22)),
-    url('assets/Кейси/Kontsentrat/крафтовий папір.png');
+    url('assets/cases/kontsentrat/kraft-paper.png');
   background-size: 100% 100%, 700px auto;
   background-position: 0 0, left center;
   background-repeat: no-repeat;
@@ -3204,6 +3204,99 @@ html[lang='en'] .kaf-hero__title {
   }
 }
 
+@media (max-width: 860px) {
+  .case-card--fsnst {
+    min-height: 0;
+    padding-bottom: clamp(236px, 60vw, 316px);
+  }
+
+  .fsnst__frame {
+    inset: 14px;
+    border-width: 2px;
+  }
+
+  .fsnst__frame-break {
+    display: none;
+  }
+
+  .fsnst__content {
+    padding: 32px 28px 0;
+    max-width: none;
+  }
+
+  .fsnst__meta {
+    font-size: clamp(11px, 2.8vw, 14px);
+    line-height: 1.38;
+    white-space: normal;
+    padding-right: 58px;
+  }
+
+  .fsnst__title {
+    margin-top: 12px;
+    font-size: clamp(28px, 7.2vw, 38px);
+    padding-right: 42px;
+  }
+
+  .fsnst__desc {
+    margin-top: 10px;
+    font-size: clamp(14.5px, 3.6vw, 16.5px);
+    line-height: 1.36;
+  }
+
+  .fsnst__desc br {
+    display: none;
+  }
+
+  .fsnst__btn {
+    margin-top: 18px;
+    margin-left: 0;
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .fsnst__chapel {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: min(88%, 420px);
+    height: auto;
+    bottom: 2px;
+    opacity: 1;
+  }
+
+  .fsnst__skovoroda {
+    left: 0;
+    right: 0;
+    margin-inline: auto;
+    width: auto;
+    height: clamp(202px, 52vw, 276px);
+    max-width: 72%;
+    bottom: -4px;
+    opacity: 1;
+  }
+
+  .fsnst__star {
+    width: 52px;
+    height: 53px;
+    top: 12px;
+    right: 12px;
+  }
+
+  .fsnst__logo {
+    width: 66px;
+    height: 66px;
+    border-width: 6px;
+    top: auto;
+    bottom: 8px;
+    right: 8px;
+  }
+
+  .fsnst__logo img {
+    width: 54px;
+    height: 54px;
+  }
+}
+
 @media (max-width: 720px) {
   .site-header {
     height: auto;
@@ -3294,71 +3387,8 @@ html[lang='en'] .kaf-hero__title {
     width: 100%;
   }
 
-  .case-card--fsnst {
-    min-height: 0;
-    padding-bottom: 240px;
-  }
-
-  .fsnst__frame {
-    inset: 16px;
-  }
-
-  .fsnst__frame-break {
-    display: none;
-  }
-
-  .fsnst__content {
-    padding: 36px 28px 0;
-  }
-
-  .fsnst__title {
-    font-size: 32px;
-  }
-
-  .fsnst__desc {
-    font-size: 15.5px;
-    line-height: 1.35;
-  }
-
-  .fsnst__desc br {
-    display: none;
-  }
-
   .fsnst__btn {
-    width: 100%;
-  }
-
-  .fsnst__chapel {
-    right: 4%;
-    width: 92%;
-    bottom: -24px;
-  }
-
-  .fsnst__skovoroda {
-    right: 18%;
-    width: 56%;
-    bottom: -18px;
-  }
-
-  .fsnst__star {
-    width: 60px;
-    height: 61px;
-    top: 16px;
-    right: 16px;
-  }
-
-  .fsnst__logo {
-    width: 72px;
-    height: 72px;
-    border-width: 6px;
-    top: auto;
-    bottom: 10px;
-    right: 10px;
-  }
-
-  .fsnst__logo img {
-    width: 60px;
-    height: 60px;
+    max-width: none;
   }
 
   .konts__desc br {
@@ -3911,7 +3941,7 @@ html[lang='en'] .kaf-hero__title {
   height: 562.5px;
   overflow: hidden;
   background-color: #17231d;
-  background-image: url("assets/Кейси/Kontsentrat/Фон.png");
+  background-image: url("assets/cases/kontsentrat/bg.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -4091,7 +4121,7 @@ html[lang='en'] .kaf-hero__title {
   width: 515px;
   height: 562px;
   background-color: #c89d76;
-  background-image: url("assets/Кейси/Kontsentrat/крафтовий папір.png");
+  background-image: url("assets/cases/kontsentrat/kraft-paper.png");
   background-size: cover;
   background-position: center;
   color: var(--color-forest);
@@ -4454,7 +4484,7 @@ html[lang='en'] .kaf-hero__title {
 
 .km-swatch--kraft {
   background-color: #c89d76;
-  background-image: url("assets/Кейси/Kontsentrat/крафтовий папір.png");
+  background-image: url("assets/cases/kontsentrat/kraft-paper.png");
   background-size: cover;
   background-position: center;
   color: #17231d;
