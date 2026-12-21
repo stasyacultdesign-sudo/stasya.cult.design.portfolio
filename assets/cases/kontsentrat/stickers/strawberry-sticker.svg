@@ -1,5 +1,5 @@
-<svg width="165" height="138" viewBox="0 0 165 138" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g filter="url(#filter0_d_99_7405)">
+﻿<svg width="165" height="138" viewBox="0 0 165 138" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g>
 <path d="M126.749 40.7447C126.749 40.7447 134.29 30.0234 144.188 36.1453C154.086 42.2725 159.675 49.8642 151.52 46.0875L143.365 42.3109C143.365 42.3109 140.57 47.1261 136.82 44.1208C133.071 41.1155 130.868 39.5947 126.748 40.7394L126.749 40.7447Z" fill="url(#paint0_linear_99_7405)"/>
 <path d="M124.211 41.0497C124.211 41.0497 132.008 16.5894 122.895 16.4759C113.786 16.3617 114.196 17.2973 114.196 17.2973C114.196 17.2973 111.671 4.37505 106.154 13.0209C100.636 21.6667 124.205 41.0451 124.205 41.0451L124.211 41.0497Z" fill="url(#paint1_linear_99_7405)"/>
 <path d="M157.406 90.0914C158.839 89.0973 159.717 86.4034 159.138 80.9116C157.588 66.2134 139.36 53.7687 139.36 53.7687C152.527 44.1546 117.047 48.6872 117.047 48.6872C117.047 48.6872 137.752 46.1401 157.406 90.0914Z" fill="url(#paint2_linear_99_7405)"/>
@@ -29,16 +29,6 @@
 <path d="M100.255 79.1817C106.777 71.4348 116.045 59.7612 115.578 49.2072C118.542 58.776 106.792 72.8756 100.255 79.1817Z" fill="#FF8D12"/>
 </g>
 <defs>
-<filter id="filter0_d_99_7405" x="9.56504" y="7.95345" width="152.879" height="129.532" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="2.08333"/>
-<feGaussianBlur stdDeviation="1.5625"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.211538 0 0 0 0 0.0233913 0 0 0 0 0.0233913 0 0 0 0.5 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_99_7405"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_99_7405" result="shape"/>
-</filter>
 <pattern id="pattern0_99_7405" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image0_99_7405" transform="scale(0.00226757 0.00212314)"/>
 </pattern>
