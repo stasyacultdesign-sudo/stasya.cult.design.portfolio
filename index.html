@@ -10,6 +10,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Inter:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" href="fonts/equateur-ua/equateur-ua-regular.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/main/photos/hero-2.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/main/photos/hero-3.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/main/photos/hero-1.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,6 +23,7 @@
       src="assets/main/hero-bg.gif"
       alt=""
       aria-hidden="true"
+      decoding="async"
     >
 
     <header class="site-header">
@@ -31,6 +36,8 @@
             alt="Логотип"
             width="55"
             height="57"
+            fetchpriority="high"
+            decoding="async"
           >
           <span class="brand__year">/ 2026</span>
         </a>
@@ -74,26 +81,32 @@
         <div class="hero__triptych">
           <figure class="hero__photo">
             <img
-              src="assets/main/photos/hero-2.png"
+              src="assets/main/photos/hero-2.webp"
               alt="Станіслава Литвиненко — портрет 1"
               width="236"
               height="315"
+              fetchpriority="high"
+              decoding="async"
             >
           </figure>
           <figure class="hero__photo">
             <img
-              src="assets/main/photos/hero-3.png"
+              src="assets/main/photos/hero-3.webp"
               alt="Станіслава Литвиненко — портрет 2"
               width="236"
               height="315"
+              fetchpriority="high"
+              decoding="async"
             >
           </figure>
           <figure class="hero__photo">
             <img
-              src="assets/main/photos/hero-1.png"
+              src="assets/main/photos/hero-1.webp"
               alt="Станіслава Литвиненко — портрет 3"
               width="236"
               height="315"
+              fetchpriority="high"
+              decoding="async"
             >
           </figure>
         </div>
@@ -185,76 +198,100 @@
           <div class="case-card__feed-track" data-feed-track>
             <div class="case-card__feed">
               <img
-                src="assets/cases/kafedra/preview/feed/k5-1.png"
+                src="assets/cases/kafedra/preview/feed/k5-1.webp"
                 alt="Допис: Життя змінюють найближчі"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/sep-1-1.png"
+                src="assets/cases/kafedra/preview/feed/sep-1-1.webp"
                 alt="Допис: Енергія початку"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/sep-4-1-2.png"
+                src="assets/cases/kafedra/preview/feed/sep-4-1-2.webp"
                 alt="Допис: Що робить пропаганда"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/post-8.png"
+                src="assets/cases/kafedra/preview/feed/post-8.webp"
                 alt="Допис: Поява соціології"
                 width="183"
                 height="228"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/oct-22-1.png"
+                src="assets/cases/kafedra/preview/feed/oct-22-1.webp"
                 alt="Допис: Мистецтво відводити очі"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/sep-5-1.png"
+                src="assets/cases/kafedra/preview/feed/sep-5-1.webp"
                 alt="Допис: Як здатні змінитися цінності під час війни?"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/oct-24-1.png"
+                src="assets/cases/kafedra/preview/feed/oct-24-1.webp"
                 alt="Допис: Як пережити сесію?!"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/k3-1.png"
+                src="assets/cases/kafedra/preview/feed/k3-1.webp"
                 alt="Допис: Попереписувались з соціологами"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/k1-1.png"
+                src="assets/cases/kafedra/preview/feed/k1-1.webp"
                 alt="Допис: Чому ми не реагуємо на катастрофи"
                 width="365"
                 height="456"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/magazine-1-1.png"
+                src="assets/cases/kafedra/preview/feed/magazine-1-1.webp"
                 alt="Допис: Чому диплом програє гаманцю?"
                 width="576"
                 height="720"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/k2-1.png"
+                src="assets/cases/kafedra/preview/feed/k2-1.webp"
                 alt="Допис: Отримання «Оскару» про талант чи не тільки?"
                 width="576"
                 height="720"
+                loading="lazy"
+                decoding="async"
               >
               <img
-                src="assets/cases/kafedra/preview/feed/oct-23-1.png"
+                src="assets/cases/kafedra/preview/feed/oct-23-1.webp"
                 alt="Допис: Скільки важить один «лайк»?"
                 width="576"
                 height="720"
+                loading="lazy"
+                decoding="async"
               >
             </div>
           </div>
@@ -268,6 +305,8 @@
           aria-hidden="true"
           width="174"
           height="183"
+          loading="lazy"
+          decoding="async"
         >
       </article>
 
@@ -303,19 +342,23 @@
 
         <img
           class="fsnst__chapel"
-          src="assets/cases/fsnst/preview/chapel.png"
+          src="assets/cases/fsnst/preview/chapel.webp"
           alt="Староакадемічний корпус НаУКМА"
           width="511"
           height="302"
+          loading="lazy"
+          decoding="async"
         >
 
         <img
           class="fsnst__skovoroda"
           data-skovoroda
-          src="assets/cases/fsnst/preview/skovoroda.png"
+          src="assets/cases/fsnst/preview/skovoroda.webp"
           alt="Григорій Сковорода — колаж ФСНСТ НаУКМА"
           width="301"
           height="350"
+          loading="lazy"
+          decoding="async"
         >
 
         <div class="fsnst__star" aria-hidden="true">
@@ -341,10 +384,12 @@
 
         <div class="fsnst__logo">
           <img
-            src="assets/cases/fsnst/preview/logo-fsnst.png"
+            src="assets/cases/fsnst/preview/logo-fsnst.webp"
             alt="Логотип ФСНСТ"
             width="89"
             height="89"
+            loading="lazy"
+            decoding="async"
           >
         </div>
       </article>
@@ -361,6 +406,8 @@
               alt="kontsentrat"
               width="451"
               height="81"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
@@ -419,6 +466,8 @@
                   aria-hidden="true"
                   width="300"
                   height="299"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
             </div>
@@ -459,10 +508,12 @@
         <div class="konts__media">
           <img
             class="konts__photo"
-            src="assets/cases/kontsentrat/preview/strawberry-photo.png"
+            src="assets/cases/kontsentrat/preview/strawberry-photo.webp"
             alt="Пакування натуральних полуничних чипсів kontsentrat"
             width="570"
             height="856"
+            loading="lazy"
+            decoding="async"
           >
         </div>
 
@@ -473,6 +524,8 @@
           aria-hidden="true"
           width="221"
           height="250"
+          loading="lazy"
+          decoding="async"
         >
 
         <img
@@ -482,6 +535,8 @@
           aria-hidden="true"
           width="240"
           height="245"
+          loading="lazy"
+          decoding="async"
         >
       </article>
     </div>
@@ -501,10 +556,12 @@
         >
           <figure class="about__photo">
             <img
-              src="assets/main/photos/about-portrait.png"
+              src="assets/main/photos/about-portrait.webp"
               alt="Станіслава Литвиненко"
               width="618"
               height="831"
+              loading="lazy"
+              decoding="async"
             >
           </figure>
           <div class="about__reactions" data-about-reactions aria-hidden="true"></div>
@@ -575,6 +632,8 @@
           alt="Логотип Станіслави Литвиненко"
           width="140"
           height="140"
+          loading="lazy"
+          decoding="async"
         >
       </a>
 
@@ -637,15 +696,15 @@
         <section class="kaf-band kaf-band--dark kaf-band--hero">
           <div class="kaf-hero__feed-wrap">
             <div class="kaf-hero__feed">
-              <img src="assets/cases/kafedra/feed/k5-1.png" alt="Життя змінюють найближчі" width="365" height="456">
-              <img src="assets/cases/kafedra/feed/sep-1-1.png" alt="Енергія початку" width="365" height="456">
-              <img src="assets/cases/kafedra/feed/sep-4-1-2.png" alt="Що робить пропаганда" width="365" height="456">
-              <img src="assets/cases/kafedra/feed/post-8.png" alt="Поява соціології" width="183" height="228">
-              <img src="assets/cases/kafedra/feed/oct-22-1.png" alt="Мистецтво відводити очі" width="365" height="456">
-              <img src="assets/cases/kafedra/feed/sep-5-1.png" alt="Як здатні змінитися цінності під час війни?" width="365" height="456">
-              <img src="assets/cases/kafedra/feed/oct-24-1.png" alt="Як пережити сесію?!" width="365" height="456">
-              <img src="assets/cases/kafedra/feed/k3-1.png" alt="Попереписувались з соціологами" width="365" height="456">
-              <img src="assets/cases/kafedra/feed/k1-1.png" alt="Чому ми не реагуємо на катастрофи" width="365" height="456">
+              <img data-src="assets/cases/kafedra/feed/k5-1.webp" alt="Життя змінюють найближчі" width="365" height="456" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/sep-1-1.webp" alt="Енергія початку" width="365" height="456" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/sep-4-1-2.webp" alt="Що робить пропаганда" width="365" height="456" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/post-8.webp" alt="Поява соціології" width="183" height="228" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/oct-22-1.webp" alt="Мистецтво відводити очі" width="365" height="456" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/sep-5-1.webp" alt="Як здатні змінитися цінності під час війни?" width="365" height="456" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/oct-24-1.webp" alt="Як пережити сесію?!" width="365" height="456" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/k3-1.webp" alt="Попереписувались з соціологами" width="365" height="456" loading="lazy" decoding="async">
+              <img data-src="assets/cases/kafedra/feed/k1-1.webp" alt="Чому ми не реагуємо на катастрофи" width="365" height="456" loading="lazy" decoding="async">
             </div>
             <div class="kaf-hero__vignette kaf-hero__vignette--top" aria-hidden="true"></div>
             <div class="kaf-hero__vignette kaf-hero__vignette--bottom" aria-hidden="true"></div>
@@ -675,11 +734,13 @@
 
           <img
             class="kaf-hero__watermark"
-            src="assets/cases/kafedra/naukma-logo.svg"
+            data-src="assets/cases/kafedra/naukma-logo.svg"
             alt=""
             aria-hidden="true"
             width="319"
             height="353"
+            loading="lazy"
+            decoding="async"
           >
         </section>
 
@@ -687,10 +748,12 @@
         <section class="kaf-band kaf-band--light kaf-band--01">
           <img
             class="kaf-01__old-feed"
-            src="assets/cases/kafedra/old-feed.png"
+            data-src="assets/cases/kafedra/old-feed.webp"
             alt="Стара сторінка кафедри соціології до редизайну"
             width="210"
             height="563"
+            loading="lazy"
+            decoding="async"
           >
 
           <div class="kaf-01__content">
@@ -725,26 +788,32 @@
 
           <img
             class="kaf-01__logo"
-            src="assets/cases/kafedra/department-logo.svg"
+            data-src="assets/cases/kafedra/department-logo.svg"
             alt="Логотип Кафедри соціології"
             width="177"
             height="61"
+            loading="lazy"
+            decoding="async"
           >
           <img
             class="kaf-decor kaf-01__star"
-            src="assets/cases/kafedra/decor/star-dark-fill-1.svg"
+            data-src="assets/cases/kafedra/decor/star-dark-fill-1.svg"
             alt=""
             aria-hidden="true"
             width="226"
             height="233"
+            loading="lazy"
+            decoding="async"
           >
           <img
             class="kaf-decor kaf-01__circle"
-            src="assets/cases/kafedra/decor/circle-dark-outline.svg"
+            data-src="assets/cases/kafedra/decor/circle-dark-outline.svg"
             alt=""
             aria-hidden="true"
             width="129"
             height="129"
+            loading="lazy"
+            decoding="async"
           >
         </section>
 
@@ -769,30 +838,36 @@
 
             <img
               class="kaf-02__colors"
-              src="assets/cases/kafedra/colors.svg"
+              data-src="assets/cases/kafedra/colors.svg"
               alt="Палітра кольорів: #03122E, #F2F5FF, #56202D, #DE9945"
               width="229"
               height="228"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
           <div class="kaf-02__carousel-wrap">
             <img
               class="kaf-02__carousel"
-              src="assets/cases/kafedra/visual-system-carousel.png"
+              data-src="assets/cases/kafedra/visual-system-carousel.webp"
               alt="Приклад слайдів каруселі візуальної системи"
               width="1000"
               height="215"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
           <img
             class="kaf-decor kaf-02__star"
-            src="assets/cases/kafedra/decor/star-light-outline-sm.svg"
+            data-src="assets/cases/kafedra/decor/star-light-outline-sm.svg"
             alt=""
             aria-hidden="true"
             width="133"
             height="140"
+            loading="lazy"
+            decoding="async"
           >
           <span class="kaf-num kaf-num--dark-bg kaf-num--br" aria-hidden="true">02</span>
         </section>
@@ -807,10 +882,12 @@
             <div class="kaf-03__grid">
               <figure class="kaf-03__card">
                 <img
-                  src="assets/cases/kafedra/format-1.png"
+                  data-src="assets/cases/kafedra/format-1.webp"
                   alt="Інституційні новини"
                   width="277"
                   height="340"
+                  loading="lazy"
+                  decoding="async"
                 >
                 <figcaption data-i18n-html="kaf03Cap1">
                   <strong>Інституційні новини:</strong> шаблони<br>
@@ -821,10 +898,12 @@
 
               <figure class="kaf-03__card">
                 <img
-                  src="assets/cases/kafedra/format-2.png"
+                  data-src="assets/cases/kafedra/format-2.webp"
                   alt="Наукпоп і дослідження"
                   width="276"
                   height="340"
+                  loading="lazy"
+                  decoding="async"
                 >
                 <figcaption data-i18n-html="kaf03Cap2">
                   <strong>Наукпоп і дослідження:</strong> верстка<br>
@@ -835,10 +914,12 @@
 
               <figure class="kaf-03__card">
                 <img
-                  src="assets/cases/kafedra/format-3.png"
+                  data-src="assets/cases/kafedra/format-3.webp"
                   alt="Залучення аудиторії"
                   width="276"
                   height="340"
+                  loading="lazy"
+                  decoding="async"
                 >
                 <figcaption data-i18n-html="kaf03Cap3">
                   <strong>Залучення аудиторії:</strong> візуальні метафори<br>
@@ -851,11 +932,13 @@
 
           <img
             class="kaf-decor kaf-03__circle-bl"
-            src="assets/cases/kafedra/decor/circle-dark-outline.svg"
+            data-src="assets/cases/kafedra/decor/circle-dark-outline.svg"
             alt=""
             aria-hidden="true"
             width="129"
             height="129"
+            loading="lazy"
+            decoding="async"
           >
         </section>
 
@@ -875,39 +958,45 @@
           </div>
 
           <div class="kaf-04__slides" data-hscroll>
-            <img class="kaf-04__slide kaf-04__slide--low" src="assets/cases/kafedra/research-carousel/sep-5-1.png" alt="Слайд 1: Як здатні змінитися цінності під час війни?" width="296" height="359">
-            <img class="kaf-04__slide kaf-04__slide--high" src="assets/cases/kafedra/research-carousel/sep-5-2.png" alt="Слайд 2: Ціннісне ядро лишається стабільним" width="296" height="359">
-            <img class="kaf-04__slide kaf-04__slide--low" src="assets/cases/kafedra/research-carousel/sep-5-3.png" alt="Слайд 3: Безпека чи свобода?" width="148" height="180">
-            <img class="kaf-04__slide kaf-04__slide--high" src="assets/cases/kafedra/research-carousel/sep-5-4.png" alt="Слайд 4: Червоні лінії" width="296" height="359">
-            <img class="kaf-04__slide kaf-04__slide--low" src="assets/cases/kafedra/research-carousel/sep-5-5.png" alt="Слайд 5: Поступка в обмін на фінанси" width="296" height="359">
-            <img class="kaf-04__slide kaf-04__slide--high" src="assets/cases/kafedra/research-carousel/sep-5-6.png" alt="Слайд 6: Україна — це я" width="296" height="359">
-            <img class="kaf-04__slide kaf-04__slide--low" src="assets/cases/kafedra/research-carousel/sep-5-7.png" alt="Слайд 7: Від єдності — до готовності діяти" width="296" height="359">
-            <img class="kaf-04__slide kaf-04__slide--high" src="assets/cases/kafedra/research-carousel/sep-5-10.png" alt="Слайд 8: Про автора дослідження" width="296" height="359">
+            <img class="kaf-04__slide kaf-04__slide--low" data-src="assets/cases/kafedra/research-carousel/sep-5-1.webp" alt="Слайд 1: Як здатні змінитися цінності під час війни?" width="296" height="359" loading="lazy" decoding="async">
+            <img class="kaf-04__slide kaf-04__slide--high" data-src="assets/cases/kafedra/research-carousel/sep-5-2.webp" alt="Слайд 2: Ціннісне ядро лишається стабільним" width="296" height="359" loading="lazy" decoding="async">
+            <img class="kaf-04__slide kaf-04__slide--low" data-src="assets/cases/kafedra/research-carousel/sep-5-3.webp" alt="Слайд 3: Безпека чи свобода?" width="148" height="180" loading="lazy" decoding="async">
+            <img class="kaf-04__slide kaf-04__slide--high" data-src="assets/cases/kafedra/research-carousel/sep-5-4.webp" alt="Слайд 4: Червоні лінії" width="296" height="359" loading="lazy" decoding="async">
+            <img class="kaf-04__slide kaf-04__slide--low" data-src="assets/cases/kafedra/research-carousel/sep-5-5.webp" alt="Слайд 5: Поступка в обмін на фінанси" width="296" height="359" loading="lazy" decoding="async">
+            <img class="kaf-04__slide kaf-04__slide--high" data-src="assets/cases/kafedra/research-carousel/sep-5-6.webp" alt="Слайд 6: Україна — це я" width="296" height="359" loading="lazy" decoding="async">
+            <img class="kaf-04__slide kaf-04__slide--low" data-src="assets/cases/kafedra/research-carousel/sep-5-7.webp" alt="Слайд 7: Від єдності — до готовності діяти" width="296" height="359" loading="lazy" decoding="async">
+            <img class="kaf-04__slide kaf-04__slide--high" data-src="assets/cases/kafedra/research-carousel/sep-5-10.webp" alt="Слайд 8: Про автора дослідження" width="296" height="359" loading="lazy" decoding="async">
           </div>
 
           <img
             class="kaf-decor kaf-04__circle-l"
-            src="assets/cases/kafedra/decor/circle-light-fill.svg"
+            data-src="assets/cases/kafedra/decor/circle-light-fill.svg"
             alt=""
             aria-hidden="true"
             width="129"
             height="129"
+            loading="lazy"
+            decoding="async"
           >
           <img
             class="kaf-decor kaf-04__circle-r"
-            src="assets/cases/kafedra/decor/circle-light-outline.svg"
+            data-src="assets/cases/kafedra/decor/circle-light-outline.svg"
             alt=""
             aria-hidden="true"
             width="121"
             height="121"
+            loading="lazy"
+            decoding="async"
           >
           <img
             class="kaf-decor kaf-04__star-r"
-            src="assets/cases/kafedra/decor/star-light-fill.svg"
+            data-src="assets/cases/kafedra/decor/star-light-fill.svg"
             alt=""
             aria-hidden="true"
             width="225"
             height="233"
+            loading="lazy"
+            decoding="async"
           >
         </section>
 
@@ -935,10 +1024,12 @@
 
               <div class="kaf-05__visual" data-hscroll>
                 <img
-                  src="assets/cases/kafedra/rhythm-carousels.png"
+                  data-src="assets/cases/kafedra/rhythm-carousels.webp"
                   alt="Приклади чергування темних і світлих слайдів у каруселях"
                   width="699"
                   height="368"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
             </div>
@@ -947,11 +1038,13 @@
           <span class="kaf-num kaf-num--light-bg kaf-num--bl" aria-hidden="true">05</span>
           <img
             class="kaf-decor kaf-05__star-bl"
-            src="assets/cases/kafedra/decor/star-dark-outline-sm.svg"
+            data-src="assets/cases/kafedra/decor/star-dark-outline-sm.svg"
             alt=""
             aria-hidden="true"
             width="137"
             height="139"
+            loading="lazy"
+            decoding="async"
           >
         </section>
 
@@ -959,10 +1052,12 @@
         <section class="kaf-band kaf-band--dark kaf-band--06">
           <img
             class="kaf-06__phone"
-            src="assets/cases/kafedra/phone-mockup.png"
+            data-src="assets/cases/kafedra/phone-mockup.webp"
             alt="Інстаграм-сторінка Кафедри соціології НаУКМА після редизайну"
             width="300"
             height="616"
+            loading="lazy"
+            decoding="async"
           >
 
           <div class="kaf-06__content">
@@ -985,11 +1080,13 @@
 
           <img
             class="kaf-decor kaf-06__star"
-            src="assets/cases/kafedra/decor/star-light-outline.svg"
+            data-src="assets/cases/kafedra/decor/star-light-outline.svg"
             alt=""
             aria-hidden="true"
             width="151"
             height="159"
+            loading="lazy"
+            decoding="async"
           >
           <span class="kaf-num kaf-num--dark-bg kaf-num--br" aria-hidden="true">06</span>
         </section>
@@ -1040,34 +1137,42 @@
 
           <div class="kaf-07__screens">
             <img
-              src="assets/cases/kafedra/stats-1.png"
+              data-src="assets/cases/kafedra/stats-1.webp"
               alt="Статистика переглядів і читачів за 90 днів"
               width="216"
               height="153"
+              loading="lazy"
+              decoding="async"
             >
             <img
-              src="assets/cases/kafedra/stats-2.png"
+              data-src="assets/cases/kafedra/stats-2.webp"
               alt="Топ дописів за вподобаннями"
               width="216"
               height="265"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
           <img
             class="kaf-decor kaf-07__star"
-            src="assets/cases/kafedra/decor/star-dark-fill-2.svg"
+            data-src="assets/cases/kafedra/decor/star-dark-fill-2.svg"
             alt=""
             aria-hidden="true"
             width="232"
             height="229"
+            loading="lazy"
+            decoding="async"
           >
           <img
             class="kaf-decor kaf-07__circle"
-            src="assets/cases/kafedra/decor/circle-dark-outline-sm.svg"
+            data-src="assets/cases/kafedra/decor/circle-dark-outline-sm.svg"
             alt=""
             aria-hidden="true"
             width="116"
             height="116"
+            loading="lazy"
+            decoding="async"
           >
         </section>
 
@@ -1075,11 +1180,13 @@
         <section class="kaf-band kaf-band--dark kaf-band--08">
           <img
             class="kaf-decor kaf-08__star-top"
-            src="assets/cases/kafedra/decor/star-light-fill.svg"
+            data-src="assets/cases/kafedra/decor/star-light-fill.svg"
             alt=""
             aria-hidden="true"
             width="225"
             height="233"
+            loading="lazy"
+            decoding="async"
           >
 
           <div class="kaf-08__content">
@@ -1114,17 +1221,21 @@
           <div class="kaf-08__certs">
             <img
               class="kaf-08__cert kaf-08__cert--light"
-              src="assets/cases/kafedra/certificate-light.png"
+              data-src="assets/cases/kafedra/certificate-light.webp"
               alt="Світлий сертифікат переможниці конкурсу"
               width="393"
               height="307"
+              loading="lazy"
+              decoding="async"
             >
             <img
               class="kaf-08__cert kaf-08__cert--dark"
-              src="assets/cases/kafedra/certificate-dark.png"
+              data-src="assets/cases/kafedra/certificate-dark.webp"
               alt="Темний сертифікат переможниці конкурсу"
               width="387"
               height="293"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
@@ -1135,10 +1246,12 @@
         <section class="kaf-band kaf-band--light kaf-band--09">
           <img
             class="kaf-09__stickers"
-            src="assets/cases/kafedra/stickers.png"
+            data-src="assets/cases/kafedra/stickers.webp"
             alt="Стікерпак Кафедри соціології НаУКМА"
             width="528"
             height="563"
+            loading="lazy"
+            decoding="async"
           >
 
           <div class="kaf-09__content">
@@ -1171,19 +1284,23 @@
           <span class="kaf-num kaf-num--light-bg kaf-num--tr" aria-hidden="true">09</span>
           <img
             class="kaf-decor kaf-09__circle"
-            src="assets/cases/kafedra/decor/circle-dark-fill.svg"
+            data-src="assets/cases/kafedra/decor/circle-dark-fill.svg"
             alt=""
             aria-hidden="true"
             width="169"
             height="164"
+            loading="lazy"
+            decoding="async"
           >
           <img
             class="kaf-decor kaf-09__star"
-            src="assets/cases/kafedra/decor/star-dark-outline-lg.svg"
+            data-src="assets/cases/kafedra/decor/star-dark-outline-lg.svg"
             alt=""
             aria-hidden="true"
             width="249"
             height="241"
+            loading="lazy"
+            decoding="async"
           >
         </section>
       </article>
@@ -1223,50 +1340,62 @@
             <div class="fm-hero__feed">
               <div class="fm-hero__tile fm-hero__tile--poster">
                 <img
-                  src="assets/cases/fsnst/visual-system-post.png"
+                  data-src="assets/cases/fsnst/visual-system-post.webp"
                   alt="Допис: Могилянці 411 років! З Днем Академії!"
                   width="342"
                   height="430"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
               <div class="fm-hero__tile">
                 <img
-                  src="assets/cases/fsnst/feed/frame-4.png"
+                  data-src="assets/cases/fsnst/feed/frame-4.webp"
                   alt="Допис ФСНСТ НаУКМА"
                   width="136"
                   height="174"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
               <div class="fm-hero__tile">
                 <img
-                  src="assets/cases/fsnst/feed/frame-12.png"
+                  data-src="assets/cases/fsnst/feed/frame-12.webp"
                   alt="Допис: 17 листопада — З Міжнародним днем студентства!"
                   width="136"
                   height="174"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
               <div class="fm-hero__tile">
                 <img
-                  src="assets/cases/fsnst/feed/frame-11.png"
+                  data-src="assets/cases/fsnst/feed/frame-11.webp"
                   alt="Допис: Зроби навчання ще краще!"
                   width="136"
                   height="174"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
               <div class="fm-hero__tile">
                 <img
-                  src="assets/cases/fsnst/feed/frame-4.png"
+                  data-src="assets/cases/fsnst/feed/frame-4.webp"
                   alt="Допис: Дякуємо — День Збройних Сил України"
                   width="136"
                   height="174"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
               <div class="fm-hero__tile">
                 <img
-                  src="assets/cases/fsnst/feed/frame-18.png"
+                  data-src="assets/cases/fsnst/feed/frame-18.webp"
                   alt="Допис: Корупція бісить? Як громадянам її відстежувати?"
                   width="136"
                   height="174"
+                  loading="lazy"
+                  decoding="async"
                 >
               </div>
             </div>
@@ -1300,11 +1429,13 @@
 
           <img
             class="fm-hero__watermark"
-            src="assets/cases/kafedra/naukma-logo.svg"
+            data-src="assets/cases/kafedra/naukma-logo.svg"
             alt=""
             aria-hidden="true"
             width="319"
             height="353"
+            loading="lazy"
+            decoding="async"
           >
         </section>
 
@@ -1316,10 +1447,12 @@
           <section class="fm-context" aria-labelledby="fm-context-heading">
             <img
               class="fm-context__old-feed"
-              src="assets/cases/fsnst/old-feed.png"
+              data-src="assets/cases/fsnst/old-feed.webp"
               alt="Попередня стрічка ФСНСТ до редизайну"
               width="195"
               height="518"
+              loading="lazy"
+              decoding="async"
             >
 
             <div class="fm-context__text">
@@ -1382,10 +1515,12 @@
           <section class="fm-system" aria-labelledby="fm-system-heading">
             <img
               class="fm-system__poster"
-              src="assets/cases/fsnst/visual-system-post.png"
+              data-src="assets/cases/fsnst/visual-system-post.webp"
               alt="Приклад допису візуальної системи ФСНСТ НаУКМА"
               width="342"
               height="430"
+              loading="lazy"
+              decoding="async"
             >
 
             <div class="fm-system__text">
@@ -1445,10 +1580,12 @@
           <!-- Palette Swatches Breaking Bottom-Right Frame -->
           <div class="fm-swatches">
             <img
-              src="assets/cases/fsnst/colors.svg"
+              data-src="assets/cases/fsnst/colors.svg"
               alt="Кольорова палітра системи: #062159, #F2F5FF, #F5B012"
               width="361"
               height="83"
+              loading="lazy"
+              decoding="async"
             >
           </div>
         </div>
@@ -1485,10 +1622,12 @@
         <section class="km-band km-band--hero">
           <div class="km-hero__media">
             <img
-              src="assets/cases/kontsentrat/strawberry-photo.png"
+              data-src="assets/cases/kontsentrat/strawberry-photo.webp"
               alt="Пакування натуральних полуничних чипсів kontsentrat"
               width="485"
               height="583"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
@@ -1498,10 +1637,12 @@
 
               <h2 class="km-hero__logo" id="konts-modal-title">
                 <img
-                  src="assets/cases/kontsentrat/logo.svg"
+                  data-src="assets/cases/kontsentrat/logo.svg"
                   alt="kontsentrat"
                   width="330"
                   height="59"
+                  loading="lazy"
+                  decoding="async"
                 >
               </h2>
 
@@ -1530,10 +1671,12 @@
 
             <img
               class="km-sticker km-peel km-peel--kraft km-hero__strawberry"
-              src="assets/cases/kontsentrat/stickers/strawberry-sticker.svg"
+              data-src="assets/cases/kontsentrat/stickers/strawberry-sticker.svg"
               alt="Наліпка полуниця"
               width="165"
               height="138"
+              loading="lazy"
+              decoding="async"
             >
           </div>
         </section>
@@ -1563,18 +1706,20 @@
 
           <img
             class="km-01__shelf"
-            src="assets/cases/kontsentrat/shelf-photo.png"
+            data-src="assets/cases/kontsentrat/shelf-photo.webp"
             alt="Конкурентне оточення на полиці супермаркету"
             width="1000"
             height="297"
+            loading="lazy"
+            decoding="async"
           >
 
-          <img class="km-sticker km-flash km-01__spark1" src="assets/cases/kontsentrat/stickers/vector-1.svg" alt="" aria-hidden="true" width="23" height="58">
-          <img class="km-sticker km-flash km-01__spark2" src="assets/cases/kontsentrat/stickers/vector-2.svg" alt="" aria-hidden="true" width="11" height="29">
-          <img class="km-sticker km-peel km-01__leaf1" src="assets/cases/kontsentrat/stickers/group-2.svg" alt="Наліпка листочок" width="91" height="74">
-          <img class="km-sticker km-peel km-01__leaf2" src="assets/cases/kontsentrat/stickers/group.svg" alt="Наліпка листочок" width="99" height="99">
-          <img class="km-sticker km-flash km-01__burst" src="assets/cases/kontsentrat/stickers/vector.svg" alt="" aria-hidden="true" width="181" height="172">
-          <img class="km-sticker km-peel km-01__slice" src="assets/cases/kontsentrat/stickers/group-1.svg" alt="Наліпка скибка яблука" width="162" height="151">
+          <img class="km-sticker km-flash km-01__spark1" data-src="assets/cases/kontsentrat/stickers/vector-1.svg" alt="" aria-hidden="true" width="23" height="58" loading="lazy" decoding="async">
+          <img class="km-sticker km-flash km-01__spark2" data-src="assets/cases/kontsentrat/stickers/vector-2.svg" alt="" aria-hidden="true" width="11" height="29" loading="lazy" decoding="async">
+          <img class="km-sticker km-peel km-01__leaf1" data-src="assets/cases/kontsentrat/stickers/group-2.svg" alt="Наліпка листочок" width="91" height="74" loading="lazy" decoding="async">
+          <img class="km-sticker km-peel km-01__leaf2" data-src="assets/cases/kontsentrat/stickers/group.svg" alt="Наліпка листочок" width="99" height="99" loading="lazy" decoding="async">
+          <img class="km-sticker km-flash km-01__burst" data-src="assets/cases/kontsentrat/stickers/vector.svg" alt="" aria-hidden="true" width="181" height="172" loading="lazy" decoding="async">
+          <img class="km-sticker km-peel km-01__slice" data-src="assets/cases/kontsentrat/stickers/group-1.svg" alt="Наліпка скибка яблука" width="162" height="151" loading="lazy" decoding="async">
         </section>
 
         <!-- Band 2: 2. Візуальна система (562px) -->
@@ -1582,10 +1727,12 @@
           <div class="km-02__left">
             <img
               class="km-02__bg"
-              src="assets/cases/kontsentrat/logo-green-photo.png"
+              data-src="assets/cases/kontsentrat/logo-green-photo.webp"
               alt="Тиснення логотипу kontsentrat на темно-зеленій фактурі"
               width="484"
               height="563"
+              loading="lazy"
+              decoding="async"
             >
 
             <div class="km-02__content">
@@ -1602,9 +1749,9 @@
               </p>
             </div>
 
-            <img class="km-sticker km-flash km-02__spark1" src="assets/cases/kontsentrat/stickers/vector-5.svg" alt="" aria-hidden="true" width="42" height="71">
-            <img class="km-sticker km-flash km-02__spark2" src="assets/cases/kontsentrat/stickers/vector-6.svg" alt="" aria-hidden="true" width="22" height="37">
-            <img class="km-sticker km-flash km-02__spark3" src="assets/cases/kontsentrat/stickers/vector-7.svg" alt="" aria-hidden="true" width="32" height="55">
+            <img class="km-sticker km-flash km-02__spark1" data-src="assets/cases/kontsentrat/stickers/vector-5.svg" alt="" aria-hidden="true" width="42" height="71" loading="lazy" decoding="async">
+            <img class="km-sticker km-flash km-02__spark2" data-src="assets/cases/kontsentrat/stickers/vector-6.svg" alt="" aria-hidden="true" width="22" height="37" loading="lazy" decoding="async">
+            <img class="km-sticker km-flash km-02__spark3" data-src="assets/cases/kontsentrat/stickers/vector-7.svg" alt="" aria-hidden="true" width="32" height="55" loading="lazy" decoding="async">
           </div>
 
           <div class="km-02__right">
@@ -1634,11 +1781,11 @@
               </div>
             </div>
 
-            <img class="km-sticker km-flash km-02__burst-cyan" src="assets/cases/kontsentrat/stickers/vector-3.svg" alt="" aria-hidden="true" width="227" height="170">
-            <img class="km-sticker km-peel km-02__apple-core" src="assets/cases/kontsentrat/stickers/apple-core.svg" alt="Наліпка яблуко" width="161" height="185">
+            <img class="km-sticker km-flash km-02__burst-cyan" data-src="assets/cases/kontsentrat/stickers/vector-3.svg" alt="" aria-hidden="true" width="227" height="170" loading="lazy" decoding="async">
+            <img class="km-sticker km-peel km-02__apple-core" data-src="assets/cases/kontsentrat/stickers/apple-core.svg" alt="Наліпка яблуко" width="161" height="185" loading="lazy" decoding="async">
           </div>
 
-          <img class="km-sticker km-flash km-02__burst-pink" src="assets/cases/kontsentrat/stickers/vector-4.svg" alt="" aria-hidden="true" width="65" height="122">
+          <img class="km-sticker km-flash km-02__burst-pink" data-src="assets/cases/kontsentrat/stickers/vector-4.svg" alt="" aria-hidden="true" width="65" height="122" loading="lazy" decoding="async">
         </section>
 
         <!-- Band 3: 3. Лінійка смаків (563px) -->
@@ -1654,36 +1801,40 @@
               миттєво диференціює смаки в лінійці.
             </p>
 
-            <img class="km-sticker km-peel km-03__leaf-tl" src="assets/cases/kontsentrat/stickers/group-9.svg" alt="Наліпка листочок" width="87" height="54">
-            <img class="km-sticker km-peel km-03__leaf-ml1" src="assets/cases/kontsentrat/stickers/group-5.svg" alt="Наліпка листочок" width="70" height="85">
-            <img class="km-sticker km-peel km-03__leaf-ml2" src="assets/cases/kontsentrat/stickers/group-6.svg" alt="Наліпка листочок" width="72" height="63">
-            <img class="km-sticker km-peel km-03__apple-r" src="assets/cases/kontsentrat/stickers/group-3.svg" alt="Наліпка половинка яблука" width="155" height="163">
-            <img class="km-sticker km-peel km-03__apple-l" src="assets/cases/kontsentrat/stickers/group-4.svg" alt="Наліпка половинка яблука" width="196" height="200">
-            <img class="km-sticker km-flash km-03__burst-bl" src="assets/cases/kontsentrat/stickers/vector-9.svg" alt="" aria-hidden="true" width="89" height="101">
+            <img class="km-sticker km-peel km-03__leaf-tl" data-src="assets/cases/kontsentrat/stickers/group-9.svg" alt="Наліпка листочок" width="87" height="54" loading="lazy" decoding="async">
+            <img class="km-sticker km-peel km-03__leaf-ml1" data-src="assets/cases/kontsentrat/stickers/group-5.svg" alt="Наліпка листочок" width="70" height="85" loading="lazy" decoding="async">
+            <img class="km-sticker km-peel km-03__leaf-ml2" data-src="assets/cases/kontsentrat/stickers/group-6.svg" alt="Наліпка листочок" width="72" height="63" loading="lazy" decoding="async">
+            <img class="km-sticker km-peel km-03__apple-r" data-src="assets/cases/kontsentrat/stickers/group-3.svg" alt="Наліпка половинка яблука" width="155" height="163" loading="lazy" decoding="async">
+            <img class="km-sticker km-peel km-03__apple-l" data-src="assets/cases/kontsentrat/stickers/group-4.svg" alt="Наліпка половинка яблука" width="196" height="200" loading="lazy" decoding="async">
+            <img class="km-sticker km-flash km-03__burst-bl" data-src="assets/cases/kontsentrat/stickers/vector-9.svg" alt="" aria-hidden="true" width="89" height="101" loading="lazy" decoding="async">
           </div>
 
           <div class="km-03__right">
             <img
-              src="assets/cases/kontsentrat/three-packs.png"
+              data-src="assets/cases/kontsentrat/three-packs.webp"
               alt="Лінійка пакувань kontsentrat: бананові, полуничні та яблучні чипси"
               width="496"
               height="563"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
-          <img class="km-sticker km-peel km-03__berry" src="assets/cases/kontsentrat/stickers/group-8.svg" alt="Наліпка полуниця" width="147" height="162">
-          <img class="km-sticker km-flash km-03__star-mid" src="assets/cases/kontsentrat/stickers/vector-8.svg" alt="" aria-hidden="true" width="52" height="78">
-          <img class="km-sticker km-peel km-03__leaf-br" src="assets/cases/kontsentrat/stickers/group-7.svg" alt="Наліпка листочок" width="104" height="104">
+          <img class="km-sticker km-peel km-03__berry" data-src="assets/cases/kontsentrat/stickers/group-8.svg" alt="Наліпка полуниця" width="147" height="162" loading="lazy" decoding="async">
+          <img class="km-sticker km-flash km-03__star-mid" data-src="assets/cases/kontsentrat/stickers/vector-8.svg" alt="" aria-hidden="true" width="52" height="78" loading="lazy" decoding="async">
+          <img class="km-sticker km-peel km-03__leaf-br" data-src="assets/cases/kontsentrat/stickers/group-7.svg" alt="Наліпка листочок" width="104" height="104" loading="lazy" decoding="async">
         </section>
 
         <!-- Band 4: 4. Технічна верстка (563px) -->
         <section class="km-band km-band--4">
           <div class="km-04__left">
             <img
-              src="assets/cases/kontsentrat/apple-back.png"
+              data-src="assets/cases/kontsentrat/apple-back.webp"
               alt="Зворот пакування яблучних чипсів із таблицею харчової цінності та штрихкодом"
               width="423"
               height="563"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
@@ -1702,15 +1853,17 @@
 
             <div class="km-04__photo">
               <img
-                src="assets/cases/kontsentrat/kraft-logo-photo.png"
+                data-src="assets/cases/kontsentrat/kraft-logo-photo.webp"
                 alt="Макрозйомка друку логотипу kontsentrat на крафтовому папері"
                 width="453"
                 height="227"
+                loading="lazy"
+                decoding="async"
               >
             </div>
 
-            <img class="km-sticker km-flash km-04__burst-tl" src="assets/cases/kontsentrat/stickers/vector-10.svg" alt="" aria-hidden="true" width="119" height="97">
-            <img class="km-sticker km-peel km-04__apple-tr" src="assets/cases/kontsentrat/stickers/group-10.svg" alt="Наліпка яблуко" width="195" height="250">
+            <img class="km-sticker km-flash km-04__burst-tl" data-src="assets/cases/kontsentrat/stickers/vector-10.svg" alt="" aria-hidden="true" width="119" height="97" loading="lazy" decoding="async">
+            <img class="km-sticker km-peel km-04__apple-tr" data-src="assets/cases/kontsentrat/stickers/group-10.svg" alt="Наліпка яблуко" width="195" height="250" loading="lazy" decoding="async">
           </div>
         </section>
 
@@ -1718,10 +1871,12 @@
         <section class="km-band km-band--5">
           <div class="km-05__guy">
             <img
-              src="assets/cases/kontsentrat/lifestyle-guy.png"
+              data-src="assets/cases/kontsentrat/lifestyle-guy.webp"
               alt="Пакування kontsentrat у міському середовищі"
               width="339"
               height="563"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
@@ -1738,17 +1893,19 @@
 
           <div class="km-05__posters">
             <img
-              src="assets/cases/kontsentrat/posters.png"
+              data-src="assets/cases/kontsentrat/posters.webp"
               alt="Серія постерів із кастомними векторними ілюстраціями фруктів"
               width="2186"
               height="944"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
-          <img class="km-sticker km-peel km-05__chip1" src="assets/cases/kontsentrat/stickers/group-12.svg" alt="Наліпка бананова скибка" width="90" height="97">
-          <img class="km-sticker km-flash km-05__burst-cyan" src="assets/cases/kontsentrat/stickers/vector-11.svg" alt="" aria-hidden="true" width="55" height="52">
-          <img class="km-sticker km-peel km-05__chip2" src="assets/cases/kontsentrat/stickers/group-11.svg" alt="Наліпка бананова скибка" width="61" height="59">
-          <img class="km-sticker km-peel km-05__banana" src="assets/cases/kontsentrat/stickers/group-1652.svg" alt="Наліпка банан" width="178" height="154">
+          <img class="km-sticker km-peel km-05__chip1" data-src="assets/cases/kontsentrat/stickers/group-12.svg" alt="Наліпка бананова скибка" width="90" height="97" loading="lazy" decoding="async">
+          <img class="km-sticker km-flash km-05__burst-cyan" data-src="assets/cases/kontsentrat/stickers/vector-11.svg" alt="" aria-hidden="true" width="55" height="52" loading="lazy" decoding="async">
+          <img class="km-sticker km-peel km-05__chip2" data-src="assets/cases/kontsentrat/stickers/group-11.svg" alt="Наліпка бананова скибка" width="61" height="59" loading="lazy" decoding="async">
+          <img class="km-sticker km-peel km-05__banana" data-src="assets/cases/kontsentrat/stickers/group-1652.svg" alt="Наліпка банан" width="178" height="154" loading="lazy" decoding="async">
         </section>
 
         <!-- Band 6: 6. Продукт (563px) -->
@@ -1768,64 +1925,78 @@
 
             <div class="km-06__inset">
               <img
-                src="assets/cases/kontsentrat/gallery/all-packs.png"
+                data-src="assets/cases/kontsentrat/gallery/all-packs.webp"
                 alt="Усі три смаки kontsentrat поруч"
                 width="190"
                 height="168"
+                loading="lazy"
+                decoding="async"
               >
             </div>
           </div>
 
           <div class="km-06__center">
             <img
-              src="assets/cases/kontsentrat/gallery/pack-banana-tall.png"
+              data-src="assets/cases/kontsentrat/gallery/pack-banana-tall.webp"
               alt="Великий план пакування бананових чипсів kontsentrat"
               width="283"
               height="563"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
           <div class="km-06__collage">
             <img
               class="km-06__cell km-06__cell--tl"
-              src="assets/cases/kontsentrat/gallery/pack-strawberry-top.png"
+              data-src="assets/cases/kontsentrat/gallery/pack-strawberry-top.webp"
               alt="Полуничні чипси kontsentrat"
               width="205"
               height="141"
+              loading="lazy"
+              decoding="async"
             >
             <img
               class="km-06__cell km-06__cell--tr"
-              src="assets/cases/kontsentrat/gallery/pack-logo-detail.png"
+              data-src="assets/cases/kontsentrat/gallery/pack-logo-detail.webp"
               alt="Деталь логотипу на пакуванні"
               width="193"
               height="105"
+              loading="lazy"
+              decoding="async"
             >
             <img
               class="km-06__cell km-06__cell--ml"
-              src="assets/cases/kontsentrat/gallery/pack-apple-wood.png"
+              data-src="assets/cases/kontsentrat/gallery/pack-apple-wood.webp"
               alt="Яблучні чипси kontsentrat на дерев'яній поверхні"
               width="205"
               height="251"
+              loading="lazy"
+              decoding="async"
             >
             <img
               class="km-06__cell km-06__cell--mr"
-              src="assets/cases/kontsentrat/gallery/pack-banana-table.png"
+              data-src="assets/cases/kontsentrat/gallery/pack-banana-table.webp"
               alt="Бананові чипси kontsentrat"
               width="193"
               height="286"
+              loading="lazy"
+              decoding="async"
             >
             <img
               class="km-06__cell km-06__cell--bot"
-              src="assets/cases/kontsentrat/gallery/packs-scattered.png"
+              data-src="assets/cases/kontsentrat/gallery/packs-scattered.webp"
               alt="Розсипані яблучні чипси та пакування kontsentrat"
               width="397"
               height="175"
+              loading="lazy"
+              decoding="async"
             >
           </div>
 
-          <img class="km-sticker km-flash km-06__burst-cyan" src="assets/cases/kontsentrat/stickers/vector-13.svg" alt="" aria-hidden="true" width="83" height="100">
-          <img class="km-sticker km-flash km-06__burst-pink" src="assets/cases/kontsentrat/stickers/vector-12.svg" alt="" aria-hidden="true" width="76" height="51">
-          <img class="km-sticker km-peel km-06__chip" src="assets/cases/kontsentrat/stickers/group-1653.svg" alt="Наліпка бананова скибка" width="47" height="43">
+          <img class="km-sticker km-flash km-06__burst-cyan" data-src="assets/cases/kontsentrat/stickers/vector-13.svg" alt="" aria-hidden="true" width="83" height="100" loading="lazy" decoding="async">
+          <img class="km-sticker km-flash km-06__burst-pink" data-src="assets/cases/kontsentrat/stickers/vector-12.svg" alt="" aria-hidden="true" width="76" height="51" loading="lazy" decoding="async">
+          <img class="km-sticker km-peel km-06__chip" data-src="assets/cases/kontsentrat/stickers/group-1653.svg" alt="Наліпка бананова скибка" width="47" height="43" loading="lazy" decoding="async">
         </section>
       </article>
     </div>

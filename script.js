@@ -828,7 +828,7 @@ function initKontsModalStickers(modal) {
   const clamp = (v, min, max) => Math.min(Math.max(v, min), max);
 
   stickers.forEach((origImg) => {
-    const src = origImg.getAttribute('src');
+    const src = origImg.getAttribute('src') || origImg.dataset.src;
     const alt = origImg.getAttribute('alt') || 'Наліпка';
     const computed = window.getComputedStyle(origImg);
     const w = origImg.offsetWidth || parseFloat(computed.width) || Number(origImg.getAttribute('width')) || 100;
@@ -1027,9 +1027,28 @@ function initCaseModals() {
   let activeModal = null;
   let lastTrigger = null;
 
+  const hydrateModalImages = (modal, limit = Infinity) => {
+    if (!modal) return;
+    let count = 0;
+    modal.querySelectorAll('img[data-src]').forEach((img) => {
+      if (count >= limit) return;
+      img.src = img.dataset.src;
+      img.removeAttribute('data-src');
+      img.loading = 'eager';
+      count += 1;
+    });
+    if (limit === Infinity) {
+      modal.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+        img.loading = 'eager';
+      });
+    }
+  };
+
   const openModal = (caseId, triggerEl) => {
     const modal = document.querySelector(`[data-case-modal="${caseId}"]`);
     if (!modal) return;
+
+    hydrateModalImages(modal);
 
     lastTrigger = triggerEl || document.activeElement;
     activeModal = modal;
@@ -1060,6 +1079,13 @@ function initCaseModals() {
   };
 
   document.querySelectorAll('[data-open-case]').forEach((trigger) => {
+    const prewarm = () => {
+      const caseId = trigger.getAttribute('data-open-case');
+      const modal = document.querySelector(`[data-case-modal="${caseId}"]`);
+      hydrateModalImages(modal, 12);
+    };
+    trigger.addEventListener('pointerenter', prewarm, { once: true });
+    trigger.addEventListener('focus', prewarm, { once: true });
     trigger.addEventListener('click', (event) => {
       event.preventDefault();
       openModal(trigger.getAttribute('data-open-case'), trigger);

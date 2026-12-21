@@ -1214,7 +1214,7 @@ html[lang='en'] .case-card__title {
   background-color: #d8b58f;
   background-image:
     linear-gradient(rgba(232, 198, 160, 0.22), rgba(232, 198, 160, 0.22)),
-    url('assets/cases/kontsentrat/kraft-paper.png');
+    url('assets/cases/kontsentrat/kraft-paper.webp');
   background-size: 100% 100%, 700px auto;
   background-position: 0 0, left center;
   background-repeat: no-repeat;
@@ -4407,7 +4407,7 @@ html[lang='en'] .kaf-hero__title {
   height: 562.5px;
   overflow: hidden;
   background-color: #17231d;
-  background-image: url("assets/cases/kontsentrat/bg.png");
+  background-image: url("assets/cases/kontsentrat/bg.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -4593,7 +4593,7 @@ html[lang='en'] .kaf-hero__title {
   width: 515px;
   height: 562px;
   background-color: #c89d76;
-  background-image: url("assets/cases/kontsentrat/kraft-paper.png");
+  background-image: url("assets/cases/kontsentrat/kraft-paper.webp");
   background-size: cover;
   background-position: center;
   color: var(--color-forest);
@@ -4957,7 +4957,7 @@ html[lang='en'] .kaf-hero__title {
 
 .km-swatch--kraft {
   background-color: #c89d76;
-  background-image: url("assets/cases/kontsentrat/kraft-paper.png");
+  background-image: url("assets/cases/kontsentrat/kraft-paper.webp");
   background-size: cover;
   background-position: center;
   color: #17231d;
