@@ -29,7 +29,7 @@
     <header class="site-header">
       <div class="site-header__backdrop" aria-hidden="true"></div>
       <div class="site-header__inner">
-        <a class="brand" href="#top" aria-label="Литвиненко Станіслава Лесіївна — на початок">
+        <a class="brand" href="#top" data-i18n-aria="ariaBrandTop" aria-label="Литвиненко Станіслава Лесіївна — на початок">
           <img
             class="brand__logo"
             src="assets/main/logo/logo-ant.svg"
@@ -42,7 +42,7 @@
           <span class="brand__year">/ 2026</span>
         </a>
 
-        <nav class="site-nav" aria-label="Основна навігація">
+        <nav class="site-nav" data-i18n-aria="ariaMainNav" aria-label="Основна навігація">
           <a class="site-nav__link" href="#about" data-i18n="navAbout">ПРО МЕНЕ</a>
           <span class="site-nav__dot" aria-hidden="true"></span>
           <a class="site-nav__link" href="#cases" data-i18n="navCases">КЕЙСИ</a>
@@ -51,7 +51,7 @@
         </nav>
 
         <div class="site-header__actions">
-          <div class="lang-switch" role="group" aria-label="Перемикач мови">
+          <div class="lang-switch" role="group" data-i18n-aria="ariaLangSwitch" aria-label="Перемикач мови">
             <button
               type="button"
               class="lang-switch__btn is-active"
@@ -74,7 +74,7 @@
 
     <div class="hero__container">
       <h1 class="hero__name" data-i18n-html="heroName">
-        ЛИТВИНЕНКО<br>СТАНІСЛАВА ЛЕСІЇВНА
+        <span class="hero__name-line">ЛИТВИНЕНКО</span> <span class="hero__name-line">СТАНІСЛАВА ЛЕСІЇВНА</span>
       </h1>
 
       <div class="hero__gallery-wrap">
@@ -117,19 +117,25 @@
       </div>
 
       <div class="hero__bottom">
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="#cases" data-i18n="ctaCases">
-            Дивитись кейси ↓
-          </a>
-          <a class="btn btn--ghost" href="#contacts">
-            <span class="btn__label" data-i18n="ctaWork">Part-time / Проєкти</span>
-          </a>
+        <div class="hero__cta-col">
+          <p class="hero__status">
+            <span class="hero__status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroStatus">Відкрита до part-time · Q1 2027</span>
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#cases" data-i18n="ctaCases">
+              Дивитись кейси ↓
+            </a>
+            <a class="btn btn--ghost" href="#contacts">
+              <span class="btn__label" data-i18n="ctaWork">Part-time / Проєкти</span>
+            </a>
+          </div>
         </div>
 
         <div class="hero__editorial">
           <p class="hero__quote" lang="bg" data-i18n-html="heroQuote">
-            Дизайн – це зрозуміти,<br>
-            як мислить аудиторія,<br>
+            Дизайн – це зрозуміти,
+            як мислить аудиторія,
             і перекласти це візуально.
           </p>
           <p class="hero__bio" data-i18n-html="heroBio">
@@ -157,12 +163,12 @@
           </p>
 
           <h3 class="case-card__title" data-i18n-html="kafedraTitle">
-            КАФЕДРА СОЦІОЛОГІЇ<br>НаУКМА
+            КАФЕДРА СОЦІОЛОГІЇ НаУКМА
           </h3>
 
           <p class="case-card__desc" data-i18n-html="kafedraDesc">
-            Як перетворити хаотичну університетську сторінку<br>
-            на цілісний медіапродукт із 64+ тис. органічних переглядів<br>
+            Як перетворити хаотичну університетську сторінку
+            на цілісний медіапродукт із 64+ тис. органічних переглядів
             – і вивести стиль у друк (сертифікати з тисненням та мерч).
           </p>
 
@@ -171,14 +177,14 @@
               <div class="case-stat">
                 <span class="case-stat__value case-stat__value--gold">64 189</span>
                 <span class="case-stat__label" data-i18n-html="kafedraStat1">
-                  переглядів<br>за 90 днів (+59,6%)
+                  переглядів за 90 днів (+59,6%)
                 </span>
               </div>
 
               <div class="case-stat">
                 <span class="case-stat__value case-stat__value--crimson">+11,7%</span>
                 <span class="case-stat__label" data-i18n-html="kafedraStat2">
-                  приріст читачів<br>(з 478 до 534)
+                  приріст читачів (з 478 до 534)
                 </span>
               </div>
             </div>
@@ -194,7 +200,7 @@
           </div>
         </div>
 
-        <div class="case-card__media" data-feed-viewport aria-label="Приклади дописів стрічки Кафедри соціології НаУКМА">
+        <div class="case-card__media" data-feed-viewport data-i18n-aria="ariaKafFeed" aria-label="Приклади дописів стрічки Кафедри соціології НаУКМА">
           <div class="case-card__feed-track" data-feed-track>
             <div class="case-card__feed">
               <img
@@ -324,9 +330,9 @@
           </h3>
 
           <p class="fsnst__desc" data-i18n-html="fsnstDesc">
-            Візуальна система з нуля для цілого факультету:<br>
-            Tone of Voice, правила роботи з образами<br>
-            та конструктор у Figma, у якому команда збирає<br>
+            Візуальна система з нуля для цілого факультету:
+            Tone of Voice, правила роботи з образами
+            та конструктор у Figma, у якому команда збирає
             пост за 20-30 хвилин.
           </p>
 
@@ -412,9 +418,9 @@
           </div>
 
           <p class="konts__desc" data-i18n-html="kontsDesc">
-            Концепт пакування натуральних чипсів для Gen Z:<br>
-            контрольований конфлікт крафту й неонового панку<br>
-            щоб пробити «банерну сліпоту»<br>
+            Концепт пакування натуральних чипсів для Gen Z:
+            контрольований конфлікт крафту й неонового панку
+            щоб пробити «банерну сліпоту»
             полиць здорового харчування.
           </p>
 
@@ -433,6 +439,7 @@
           data-banana-sticker
           role="button"
           tabindex="0"
+          data-i18n-aria="ariaBananaPeel"
           aria-label="Відклеїти наліпку банан"
           aria-pressed="false"
         >
@@ -552,6 +559,7 @@
           data-about-photo
           role="button"
           tabindex="0"
+          data-i18n-aria="ariaAboutLike"
           aria-label="Натисніть, щоб поставити лайк фото"
         >
           <figure class="about__photo">
@@ -571,34 +579,34 @@
           <h2 class="about__heading" data-i18n="aboutHeading">ДО СПРАВИ</h2>
 
           <p class="about__text" data-i18n-html="aboutP1">
-            Шукаю команду або проєкти формату <strong>part-time</strong>,<br>
-            де цінують системність, живий діалог без канцеляриту<br>
+            Шукаю команду або проєкти формату <strong>part-time</strong>,
+            де цінують системність, живий діалог без канцеляриту
             й дизайн із характером.
           </p>
 
           <p class="about__text" data-i18n-html="aboutP2">
-            Найкраще працюю там, де треба навести лад у хаосі<br>
+            Найкраще працюю там, де треба навести лад у хаосі
             або зробити складне зрозумілим:
           </p>
 
           <ul class="about__list" data-i18n-html="aboutList">
             <li>
-              <strong>SMM-системи та шаблони у Figma,</strong><br>
+              <strong>SMM-системи та шаблони у Figma,</strong>
               які не ламаються в руках команди;
             </li>
             <li>
-              <strong>візуалізація досліджень, даних і текстів</strong><br>
+              <strong>візуалізація досліджень, даних і текстів</strong>
               для НГО, EdTech та медіа;
             </li>
             <li>
-              <strong>пакування, мерч і поліграфія</strong><br>
+              <strong>пакування, мерч і поліграфія</strong>
               – від концепту до технічної підготовки під друк.
             </li>
           </ul>
 
           <p class="about__text about__text--closing" data-i18n-html="aboutP3">
-            Якщо вам потрібна дизайнерка, яка не просто<br>
-            «посуне макет», а розбереться в контексті<br>
+            Якщо вам потрібна дизайнерка, яка не просто
+            «посуне макет», а розбереться в контексті
             й збере робочу систему – пишіть.
           </p>
 
@@ -626,44 +634,75 @@
 
   <footer class="site-footer" id="contacts">
     <div class="site-footer__container">
-      <a class="site-footer__logo" href="#top" aria-label="Повернутися нагору">
-        <img
-          src="assets/main/logo/logo-circle.svg"
-          alt="Логотип Станіслави Литвиненко"
-          width="140"
-          height="140"
-          loading="lazy"
-          decoding="async"
-        >
-      </a>
+      <div class="site-footer__main">
+        <a class="site-footer__logo" href="#top" data-i18n-aria="ariaBackToTop" aria-label="Повернутися нагору">
+          <img
+            src="assets/main/logo/logo-circle.svg"
+            alt="Логотип Станіслави Литвиненко"
+            width="140"
+            height="140"
+            loading="lazy"
+            decoding="async"
+          >
+        </a>
 
-      <ul class="site-footer__contacts">
-        <li>
-          <strong>Telegram:</strong>
+        <ul class="site-footer__contacts">
+          <li>
+            <strong>Telegram:</strong>
+            <a
+              class="footer-link footer-link--underlined"
+              href="https://t.me/Stasya_cult"
+              target="_blank"
+              rel="noopener noreferrer"
+            >@Stasya_cult</a>
+          </li>
+          <li>
+            <strong>Email:</strong>
+            <button
+              type="button"
+              class="footer-link footer-link--copy"
+              data-copy-email="stasya.cult.design@gmail.com"
+              data-i18n-aria="ariaCopyEmail"
+              aria-label="Скопіювати email"
+            >stasya.cult.design@gmail.com</button>
+          </li>
+          <li>
+            <strong data-i18n="footerBlogLabel">Блог про пакування та візуал:</strong>
+            <a
+              class="footer-link footer-link--underlined"
+              href="https://www.instagram.com/stasya.cult"
+              target="_blank"
+              rel="noopener noreferrer"
+            >stasya.cult</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__cv">
+        <h3 class="footer__cv-title" data-i18n="cvHeading">Резюме (PDF)</h3>
+        <div class="footer__cv-actions">
           <a
-            class="footer-link footer-link--underlined"
-            href="https://t.me/Stasya_cult"
-            target="_blank"
-            rel="noopener noreferrer"
-          >@Stasya_cult</a>
-        </li>
-        <li>
-          <strong>Email:</strong>
+            class="cv-btn cv-btn--primary"
+            href="assets/cv/cv-ua.pdf"
+            download="Stanislava-Lytvynenko-CV-UA.pdf"
+          >
+            <svg class="cv-btn__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 2.5v7.5m0 0L5 7m3 3 3-3M2.5 12.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span data-i18n="cvUa">Завантажити CV (UA)</span>
+          </a>
           <a
-            class="footer-link"
-            href="mailto:stasya.cult.design@gmail.com"
-          >stasya.cult.design@gmail.com</a>
-        </li>
-        <li>
-          <strong data-i18n="footerBlogLabel">Блог про пакування та візуал:</strong>
-          <a
-            class="footer-link footer-link--underlined"
-            href="https://www.instagram.com/stasya.cult"
-            target="_blank"
-            rel="noopener noreferrer"
-          >stasya.cult</a>
-        </li>
-      </ul>
+            class="cv-btn cv-btn--secondary"
+            href="assets/cv/cv-en.pdf"
+            download="Stanislava-Lytvynenko-CV-EN.pdf"
+          >
+            <svg class="cv-btn__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 2.5v7.5m0 0L5 7m3 3 3-3M2.5 12.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span data-i18n="cvEn">Download CV (EN)</span>
+          </a>
+        </div>
+      </div>
     </div>
   </footer>
 
@@ -677,6 +716,9 @@
     hidden
   >
     <div class="case-modal__backdrop" data-close-modal></div>
+    <div class="case-modal__progress" aria-hidden="true">
+      <div class="case-modal__progress-bar" data-modal-progress></div>
+    </div>
 
     <div class="case-modal__dialog">
       <button
@@ -713,21 +755,21 @@
           <div class="kaf-hero__content">
             <p class="kaf-hero__meta">SMM DESIGN SYSTEM • ART DIRECTION • 2026</p>
             <h2 class="kaf-hero__title" id="kafedra-modal-title" data-i18n-html="kafHeroTitle">
-              КАФЕДРА СОЦІОЛОГІЇ<br>НаУКМА
+              КАФЕДРА СОЦІОЛОГІЇ НаУКМА
             </h2>
             <p class="kaf-hero__subtitle" data-i18n-html="kafHeroSubtitle">
-              редизайн соцмереж<br>та візуальна система
+              редизайн соцмереж та візуальна система
             </p>
             <p class="kaf-hero__desc" data-i18n-html="kafHeroDesc">
-              Комплексний редизайн, уніфікація візуальної мови<br>
-              та артдирекшн цифрової репрезентації кафедри<br>
-              соціології Києво-Могилянської академії<br>
-              (НаУКМА, 2026), спрямовані на перетворення<br>
+              Комплексний редизайн, уніфікація візуальної мови
+              та артдирекшн цифрової репрезентації кафедри
+              соціології Києво-Могилянської академії
+              (НаУКМА, 2026), спрямовані на перетворення
               сторінки на цілісний медіапродукт.
             </p>
             <p class="kaf-hero__role" data-i18n-html="kafHeroRole">
-              <strong>Роль:</strong> Head of SMM &amp; Lead Graphic Designer<br>
-              (артдирекшн, конструювання дизайн-системи,<br>
+              <strong>Роль:</strong> Head of SMM &amp; Lead Graphic Designer
+              (артдирекшн, конструювання дизайн-системи,
               верстка ключових каруселей та фінальне редакційне вичитування)
             </p>
           </div>
@@ -760,26 +802,26 @@
             <h3 class="kaf-heading kaf-heading--dark" data-i18n="kaf01Heading">КОНТЕКСТ І ПРОБЛЕМА</h3>
 
             <p class="kaf-p kaf-p--dark" data-i18n-html="kaf01P1">
-              <strong>Було:</strong> Попри високу якість самого освітнього продукту,<br>
-              сторінка кафедри не мала єдиної візуальної мови, через що кожен<br>
-              допис створювався ситуативно в хаотичних палітрах, шрифтах і<br>
-              форматах – від випадкових знімків з аудиторій до відверто<br>
-              несумісних шаблонів. Як наслідок, змістовний академічний контент<br>
-              розчинявся в алгоритмічній стрічці й не генерував органічного<br>
+              <strong>Було:</strong> Попри високу якість самого освітнього продукту,
+              сторінка кафедри не мала єдиної візуальної мови, через що кожен
+              допис створювався ситуативно в хаотичних палітрах, шрифтах і
+              форматах – від випадкових знімків з аудиторій до відверто
+              несумісних шаблонів. Як наслідок, змістовний академічний контент
+              розчинявся в алгоритмічній стрічці й не генерував органічного
               поширення.
             </p>
 
             <p class="kaf-p kaf-p--dark" data-i18n-html="kaf01P2">
-              <strong>Задача:</strong> Очолити <em>SMM</em>-команду та, відштовхуючись від наявного<br>
-              візуального імпульсу, «вичистити» його від випадкових нашарувань<br>
-              і перетворити на відтворювану дизайн-систему для структурування<br>
+              <strong>Задача:</strong> Очолити <em>SMM</em>-команду та, відштовхуючись від наявного
+              візуального імпульсу, «вичистити» його від випадкових нашарувань
+              і перетворити на відтворювану дизайн-систему для структурування
               освітнього контенту й інституційних новин.
             </p>
 
             <p class="kaf-p kaf-p--dark" data-i18n-html="kaf01P3">
-              <strong>Мої зони відповідальності:</strong> делегування й розподіл завдань,<br>
-              формалізація правил верстки у Figma, онбординг і навчання<br>
-              нових дизайнерок/-ів, виробництво ключових каруселей<br>
+              <strong>Мої зони відповідальності:</strong> делегування й розподіл завдань,
+              формалізація правил верстки у Figma, онбординг і навчання
+              нових дизайнерок/-ів, виробництво ключових каруселей
               та фінальний контроль якості (art direction).
             </p>
           </div>
@@ -823,9 +865,9 @@
             <div class="kaf-02__text">
               <h3 class="kaf-heading kaf-heading--light" data-i18n="kaf02Heading">ВІЗУАЛЬНА СИСТЕМА</h3>
               <p class="kaf-p kaf-p--light kaf-02__desc" data-i18n-html="kaf02Desc">
-                Побудувала стиль на контрасті глибокого синього та світлого кольорів<br>
-                з двома акцентними кольорами. Єдина типографіка, велика наскрізна<br>
-                нумерація слайдів та чіткі правила роботи з фото дозволяють<br>
+                Побудувала стиль на контрасті глибокого синього та світлого кольорів
+                з двома акцентними кольорами. Єдина типографіка, велика наскрізна
+                нумерація слайдів та чіткі правила роботи з фото дозволяють
                 поєднувати академічні анонси з попкультурними темами.
               </p>
 
@@ -890,8 +932,8 @@
                   decoding="async"
                 >
                 <figcaption data-i18n-html="kaf03Cap1">
-                  <strong>Інституційні новини:</strong> шаблони<br>
-                  для захистів дисертацій і подій,<br>
+                  <strong>Інституційні новини:</strong> шаблони
+                  для захистів дисертацій і подій,
                   що зберігають серйозність бренду.
                 </figcaption>
               </figure>
@@ -906,8 +948,8 @@
                   decoding="async"
                 >
                 <figcaption data-i18n-html="kaf03Cap2">
-                  <strong>Наукпоп і дослідження:</strong> верстка<br>
-                  для перекладу складних соціологічних<br>
+                  <strong>Наукпоп і дослідження:</strong> верстка
+                  для перекладу складних соціологічних
                   текстів у формат каруселей.
                 </figcaption>
               </figure>
@@ -922,8 +964,8 @@
                   decoding="async"
                 >
                 <figcaption data-i18n-html="kaf03Cap3">
-                  <strong>Залучення аудиторії:</strong> візуальні метафори<br>
-                  та інтерактивні рубрики для органічного<br>
+                  <strong>Залучення аудиторії:</strong> візуальні метафори
+                  та інтерактивні рубрики для органічного
                   поширення серед студентів.
                 </figcaption>
               </figure>
@@ -948,11 +990,11 @@
 
           <div class="kaf-04__header">
             <h3 class="kaf-heading kaf-heading--light" data-i18n-html="kaf04Heading">
-              ВІЗУАЛІЗАЦІЯ СОЦІОЛОГІЧНИХ<br>ДОСЛІДЖЕНЬ
+              ВІЗУАЛІЗАЦІЯ СОЦІОЛОГІЧНИХ ДОСЛІДЖЕНЬ
             </h3>
             <p class="kaf-p kaf-p--light kaf-04__desc" data-i18n-html="kaf04Desc">
-              Академічні соцмережі зазвичай грішать «стінами» сухого тексту.<br>
-              У серії за дисертацією Едема Галімова я перевела цифри опитувань<br>
+              Академічні соцмережі зазвичай грішать «стінами» сухого тексту.
+              У серії за дисертацією Едема Галімова я перевела цифри опитувань
               у графіки в кольорах кафедри та розбила висновки на короткі картки.
             </p>
           </div>
@@ -1008,16 +1050,16 @@
             <div class="kaf-05__grid">
               <div class="kaf-05__text">
                 <p class="kaf-p kaf-p--dark" data-i18n-html="kaf05P1">
-                  На обкладинку виносимо<br>
-                  чіпку візуальну метафору<br>
-                  й коротке питання,<br>
+                  На обкладинку виносимо
+                  чіпку візуальну метафору
+                  й коротке питання,
                   щоб зупинити скрол.
                 </p>
                 <p class="kaf-p kaf-p--dark" data-i18n-html="kaf05P2">
-                  Усередині каруселі<br>
-                  чергуємо темні та світлі<br>
-                  фони, щоб око<br>
-                  не втомлювалося<br>
+                  Усередині каруселі
+                  чергуємо темні та світлі
+                  фони, щоб око
+                  не втомлювалося
                   від тексту.
                 </p>
               </div>
@@ -1062,17 +1104,17 @@
 
           <div class="kaf-06__content">
             <h3 class="kaf-heading kaf-heading--light" data-i18n-html="kaf06Heading">
-              СТРІЧКА ПІСЛЯ<br>ВПРОВАДЖЕННЯ СИСТЕМИ
+              СТРІЧКА ПІСЛЯ ВПРОВАДЖЕННЯ СИСТЕМИ
             </h3>
 
             <ul class="kaf-list kaf-list--light" data-i18n-html="kaf06List">
               <li>Єдина візуальна ідентичність у постах та Highlights.</li>
               <li>
-                Чітке розмежування інформаційних і розважальних рубрик<br>
+                Чітке розмежування інформаційних і розважальних рубрик
                 без візуального шуму.
               </li>
               <li>
-                Прискорення виробництва контенту командою завдяки<br>
+                Прискорення виробництва контенту командою завдяки
                 зафіксованим шаблонам у Figma.
               </li>
             </ul>
@@ -1097,7 +1139,7 @@
 
           <div class="kaf-07__content">
             <h3 class="kaf-heading kaf-heading--dark" data-i18n-html="kaf07Heading">
-              РЕЗУЛЬТАТИ<br>
+              РЕЗУЛЬТАТИ
               <span class="kaf-07__subhead">(ОРГАНІЧНЕ ЗРОСТАННЯ ЗА 90 ДНІВ)</span>
             </h3>
 
@@ -1130,7 +1172,7 @@
             </div>
 
             <p class="kaf-07__note" data-i18n-html="kaf07Note">
-              Понад 95% взаємодій на сторінці генерують саме графічні каруселі,<br>
+              Понад 95% взаємодій на сторінці генерують саме графічні каруселі,
               а половину охоплень забезпечують репости серед непідписників.
             </p>
           </div>
@@ -1191,28 +1233,28 @@
 
           <div class="kaf-08__content">
             <h3 class="kaf-heading kaf-heading--light" data-i18n-html="kaf08Heading">
-              ПОЛІГРАФІЯ:<br>СЕРТИФІКАТИ
+              ПОЛІГРАФІЯ: СЕРТИФІКАТИ
             </h3>
 
             <p class="kaf-p kaf-p--light kaf-08__lead" data-i18n-html="kaf08Lead">
-              <strong>Нагородні сертифікати (препрес і тиснення фольгою)</strong><br>
-              Серія іменних дипломів для спільних конкурсів<br>
-              кафедри соціології НаУКМА та КМІС<br>
+              <strong>Нагородні сертифікати (препрес і тиснення фольгою)</strong>
+              Серія іменних дипломів для спільних конкурсів
+              кафедри соціології НаУКМА та КМІС
               <em>імені Валерія Хмелька й Володимира Оссовського (2026).</em>
             </p>
 
             <ul class="kaf-list kaf-list--light kaf-list--compact" data-i18n-html="kaf08List">
               <li>
-                <strong>Візуал:</strong> бароковий орнаментальний каркас<br>
-                (відсилка до 400-річної історії Академії),<br>
-                графічні портрети соціологів<br>
+                <strong>Візуал:</strong> бароковий орнаментальний каркас
+                (відсилка до 400-річної історії Академії),
+                графічні портрети соціологів
                 та каліграфічний акцент на іменах переможниць.
               </li>
               <li>
-                <strong>Технічна реалізація:</strong> розділення візуалу<br>
-                для магістерського (темна база + срібне тиснення)<br>
-                й бакалаврського (світла база + чорне тиснення) рівнів;<br>
-                повна додрукарська підготовка макетів<br>
+                <strong>Технічна реалізація:</strong> розділення візуалу
+                для магістерського (темна база + срібне тиснення)
+                й бакалаврського (світла база + чорне тиснення) рівнів;
+                повна додрукарська підготовка макетів
                 під вибіркове тиснення фольгою та супровід у друкарні.
               </li>
             </ul>
@@ -1256,26 +1298,26 @@
 
           <div class="kaf-09__content">
             <h3 class="kaf-heading kaf-heading--dark" data-i18n-html="kaf09Heading">
-              ПОЛІГРАФІЯ:<br>НАЛІПКИ
+              ПОЛІГРАФІЯ: НАЛІПКИ
             </h3>
 
             <p class="kaf-p kaf-p--dark kaf-09__lead" data-i18n-html="kaf09Lead">
-              <strong>Мерч для спільноти (стікерпак з висічкою)</strong><br>
-              Стікерпак, побудований на локальних кодах<br>
-              і професійному гуморі соціологів<br>
-              («мультипарадигма», «соціологічна оптика»,<br>
+              <strong>Мерч для спільноти (стікерпак з висічкою)</strong>
+              Стікерпак, побудований на локальних кодах
+              і професійному гуморі соціологів
+              («мультипарадигма», «соціологічна оптика»,
               архітектурна графіка корпусу НаУКМА).
             </p>
 
             <ul class="kaf-list kaf-list--dark kaf-list--compact" data-i18n-html="kaf09List">
               <li>
-                <strong>Задача:</strong> посилити відчуття приналежності<br>
-                серед студентів та абітурієнтів<br>
+                <strong>Задача:</strong> посилити відчуття приналежності
+                серед студентів та абітурієнтів
                 без шаблонного офіціозу.
               </li>
               <li>
-                <strong>Технічна реалізація:</strong> векторна ілюстрація,<br>
-                підготовка контурів порізки (kiss-cut)<br>
+                <strong>Технічна реалізація:</strong> векторна ілюстрація,
+                підготовка контурів порізки (kiss-cut)
                 та кольороподіл під друк.
               </li>
             </ul>
@@ -1303,6 +1345,36 @@
             decoding="async"
           >
         </section>
+
+        <footer class="case-modal-nav case-modal-nav--kafedra" data-i18n-aria="ariaModalNav" aria-label="Навігація кейсом">
+          <div class="case-modal-nav__contacts">
+            <span class="case-modal-nav__label" data-i18n="modalDiscuss">Обговорити проєкт:</span>
+            <div class="case-modal-nav__links">
+              <a
+                class="case-modal-nav__contact"
+                href="https://t.me/Stasya_cult"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Telegram</a>
+              <span class="case-modal-nav__dot" aria-hidden="true">•</span>
+              <button
+                type="button"
+                class="case-modal-nav__contact case-modal-nav__contact--copy"
+                data-copy-email="stasya.cult.design@gmail.com"
+                data-i18n-aria="ariaCopyEmail"
+                aria-label="Скопіювати email"
+              >stasya.cult.design@gmail.com</button>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="case-modal-nav__next"
+            data-next-case="fsnst"
+          >
+            <span data-i18n="modalNextCase">Наступний кейс →</span>
+          </button>
+        </footer>
       </article>
     </div>
   </div>
@@ -1317,6 +1389,9 @@
     hidden
   >
     <div class="case-modal__backdrop" data-close-modal></div>
+    <div class="case-modal__progress" aria-hidden="true">
+      <div class="case-modal__progress-bar" data-modal-progress></div>
+    </div>
 
     <div class="case-modal__dialog">
       <button
@@ -1406,23 +1481,23 @@
           <div class="fm-hero__content">
             <p class="fm-hero__meta">ART DIRECTION · DESIGN SYSTEM · SMM STRATEGY · 2026</p>
             <h2 class="fm-hero__title" id="fsnst-modal-title" data-i18n-html="fmHeroTitle">
-              МАСШТАБУВАННЯ:<br>
-              РЕДИЗАЙН ФАКУЛЬТЕТУ<br>
+              МАСШТАБУВАННЯ:
+              РЕДИЗАЙН ФАКУЛЬТЕТУ
               (<span class="fm-hero__accent">ФСНСТ</span>)
             </h2>
             <p class="fm-hero__desc" data-i18n-html="fmHeroDesc1">
-              Комплексна розробка візуальної айдентики,<br>
-              комунікаційної стратегії та модульних шаблонів<br>
-              для Факультету соціальних наук і соціальних технологій<br>
+              Комплексна розробка візуальної айдентики,
+              комунікаційної стратегії та модульних шаблонів
+              для Факультету соціальних наук і соціальних технологій
               Києво-Могилянської академії.
             </p>
             <p class="fm-hero__desc fm-hero__desc--second" data-i18n-html="fmHeroDesc2">
-              Проєкт став наступним етапом масштабування після<br>
+              Проєкт став наступним етапом масштабування після
               редизайну кафедри соціології.
             </p>
             <p class="fm-hero__role" data-i18n-html="fmHeroRole">
-              <strong>Роль:</strong> Head of SMM &amp; Art Director<br>
-              (дизайн-система з нуля, гайдлайн і Tone of Voice,<br>
+              <strong>Роль:</strong> Head of SMM &amp; Art Director
+              (дизайн-система з нуля, гайдлайн і Tone of Voice,
               бібліотека шаблонів у Figma, організація процесів команди)
             </p>
           </div>
@@ -1459,32 +1534,32 @@
               <h3 class="fm-heading" id="fm-context-heading" data-i18n="fmContextHeading">КОНТЕКСТ І ПРОБЛЕМА</h3>
 
               <p class="fm-p" data-i18n-html="fmContextP1">
-                <strong>Контекст:</strong> ФСНСТ об’єднує три напрями<br>
-                (соціологія, політологія, PR), деканат і студентські ініціативи.<br>
-                Сторінка має працювати як єдина «комунікаційна парасолька»<br>
-                та інформаційний хаб, щоб події не губилися в локальних чатах<br>
+                <strong>Контекст:</strong> ФСНСТ об’єднує три напрями
+                (соціологія, політологія, PR), деканат і студентські ініціативи.
+                Сторінка має працювати як єдина «комунікаційна парасолька»
+                та інформаційний хаб, щоб події не губилися в локальних чатах
                 і розсилках.
               </p>
 
               <p class="fm-p" data-i18n-html="fmContextP2">
-                <strong>Було:</strong> Попередня стрічка не мала зафіксованих норм:<br>
-                випадкові шрифти, неунормовані кольори, несумісні формати<br>
-                й відсутність ієрархії створювали візуальний шум.<br>
-                Через складність ручної верстки студентські SMM-команди<br>
+                <strong>Було:</strong> Попередня стрічка не мала зафіксованих норм:
+                випадкові шрифти, неунормовані кольори, несумісні формати
+                й відсутність ієрархії створювали візуальний шум.
+                Через складність ручної верстки студентські SMM-команди
                 швидко вигорали.
               </p>
 
               <p class="fm-p" data-i18n-html="fmContextP3">
-                <strong>Задача:</strong> Спроєктувати з нуля стриману інституційну систему,<br>
-                позбавлену бюрократичного офіціозу, та алгоритмізувати<br>
-                виробництво контенту так, щоб будь-який дизайнер команди<br>
+                <strong>Задача:</strong> Спроєктувати з нуля стриману інституційну систему,
+                позбавлену бюрократичного офіціозу, та алгоритмізувати
+                виробництво контенту так, щоб будь-який дизайнер команди
                 збирав типовий макет у Figma за 20-30 хвилин.
               </p>
 
               <p class="fm-p" data-i18n-html="fmContextP4">
-                <strong>Комунікаційна рамка (Tone of Voice):</strong><br>
-                Архетип «Сучасний літописець + Деканат, близький до студентства»<br>
-                – інклюзивна мова, активна дія та чітка навігація без канцеляриту<br>
+                <strong>Комунікаційна рамка (Tone of Voice):</strong>
+                Архетип «Сучасний літописець + Деканат, близький до студентства»
+                – інклюзивна мова, активна дія та чітка навігація без канцеляриту
                 й вузьколокального сленгу однієї кафедри.
               </p>
             </div>
@@ -1527,30 +1602,30 @@
               <h3 class="fm-heading" id="fm-system-heading" data-i18n="fmSystemHeading">ВІЗУАЛЬНА СИСТЕМА</h3>
 
               <p class="fm-p" data-i18n-html="fmSystemP1">
-                <strong>Каркас і навігація:</strong> Тонка периметральна рамка,<br>
-                яку «пробивають» ключові акценти; фіксований логотип ФСНСТ<br>
-                у правому нижньому куті та 10-променева геральдична зірка<br>
+                <strong>Каркас і навігація:</strong> Тонка периметральна рамка,
+                яку «пробивають» ключові акценти; фіксований логотип ФСНСТ
+                у правому нижньому куті та 10-променева геральдична зірка
                 для керування траєкторією погляду.
               </p>
 
               <p class="fm-p" data-i18n-html="fmSystemP2">
-                <strong>Моногарнітурна типографіка:</strong> Виключно <span class="fm-kyiv-sample">Kyiv Type Sans</span><br>
-                без сторонніх шрифтів – ієрархія тримається на масштабі,<br>
-                жирності та контрасті трьох базових кольорів<br>
-                (глибокий академічний синій, світлий паперовий,<br>
+                <strong>Моногарнітурна типографіка:</strong> Виключно <span class="fm-kyiv-sample">Kyiv Type Sans</span>
+                без сторонніх шрифтів – ієрархія тримається на масштабі,
+                жирності та контрасті трьох базових кольорів
+                (глибокий академічний синій, світлий паперовий,
                 вохристий жовтий).
               </p>
 
               <p class="fm-p" data-i18n-html="fmSystemP3">
-                <strong>Логіка образів:</strong> Чіткий розподіл за типом події<br>
-                – реальні фото для персоналізованих приводів<br>
-                (лекції, нагородження) та історичні постаті<br>
+                <strong>Логіка образів:</strong> Чіткий розподіл за типом події
+                – реальні фото для персоналізованих приводів
+                (лекції, нагородження) та історичні постаті
                 (бібліотека у Figma) для загальних оголошень.
               </p>
 
               <p class="fm-p" data-i18n-html="fmSystemP4">
-                <strong>AI Hygiene:</strong> Сувора заборона генеративних ШІ-ілюстрацій;<br>
-                інструменти ШІ дозволені виключно для технічної ретуші та<br>
+                <strong>AI Hygiene:</strong> Сувора заборона генеративних ШІ-ілюстрацій;
+                інструменти ШІ дозволені виключно для технічної ретуші та
                 відновлення країв реальних фото й архівних сканів.
               </p>
             </div>
@@ -1589,6 +1664,36 @@
             >
           </div>
         </div>
+
+        <footer class="case-modal-nav case-modal-nav--fsnst" data-i18n-aria="ariaModalNav" aria-label="Навігація кейсом">
+          <div class="case-modal-nav__contacts">
+            <span class="case-modal-nav__label" data-i18n="modalDiscuss">Обговорити проєкт:</span>
+            <div class="case-modal-nav__links">
+              <a
+                class="case-modal-nav__contact"
+                href="https://t.me/Stasya_cult"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Telegram</a>
+              <span class="case-modal-nav__dot" aria-hidden="true">•</span>
+              <button
+                type="button"
+                class="case-modal-nav__contact case-modal-nav__contact--copy"
+                data-copy-email="stasya.cult.design@gmail.com"
+                data-i18n-aria="ariaCopyEmail"
+                aria-label="Скопіювати email"
+              >stasya.cult.design@gmail.com</button>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="case-modal-nav__next"
+            data-next-case="kontsentrat"
+          >
+            <span data-i18n="modalNextCase">Наступний кейс →</span>
+          </button>
+        </footer>
       </article>
     </div>
   </div>
@@ -1603,6 +1708,9 @@
     hidden
   >
     <div class="case-modal__backdrop" data-close-modal></div>
+    <div class="case-modal__progress" aria-hidden="true">
+      <div class="case-modal__progress-bar" data-modal-progress></div>
+    </div>
 
     <div class="case-modal__dialog">
       <button
@@ -1648,14 +1756,14 @@
 
               <div class="km-hero__desc" data-i18n-html="kmHeroDesc">
                 <p>
-                  Дизайн пакування та візуальна айдентика.<br>
-                  Концепт пакування натуральних фруктових<br>
+                  Дизайн пакування та візуальна айдентика.
+                  Концепт пакування натуральних фруктових
                   чипсів для аудиторії Gen Z.
                 </p>
                 <p>
-                  Айдентика побудована на контрольованому<br>
-                  візуальному конфлікті крафту та панку,<br>
-                  щоб пробити «банерну сліпоту»<br>
+                  Айдентика побудована на контрольованому
+                  візуальному конфлікті крафту та панку,
+                  щоб пробити «банерну сліпоту»
                   полиць здорового харчування.
                 </p>
               </div>
@@ -1663,7 +1771,7 @@
 
             <div class="km-hero__role">
               <p data-i18n-html="kmHeroRole">
-                <strong>Роль:</strong> Graphic Designer<br>
+                <strong>Роль:</strong> Graphic Designer
                 (стратегія, дизайн пакування, векторна ілюстрація, додрукарська верстка)
               </p>
               <p class="km-hero__concept" data-i18n="kmHeroConcept">Концепт · 2026</p>
@@ -1688,17 +1796,17 @@
 
             <div class="km-01__cols">
               <p class="km-copy km-copy--bar" data-i18n-html="km01P1">
-                <strong>Проблема:</strong> Здорові снеки на полицях зазвичай<br>
-                використовують стерильний еко-мінімалізм.<br>
-                Для аудиторії Gen Z це створює «банерну сліпоту»:<br>
-                продукт зчитується як нудна дієтична добавка,<br>
+                <strong>Проблема:</strong> Здорові снеки на полицях зазвичай
+                використовують стерильний еко-мінімалізм.
+                Для аудиторії Gen Z це створює «банерну сліпоту»:
+                продукт зчитується як нудна дієтична добавка,
                 а не бажана покупка.
               </p>
 
               <p class="km-copy km-copy--bar" data-i18n-html="km01P2">
-                <strong>Задача:</strong> Перетворити фруктові чипси<br>
-                з «корисної звички» на сміливий<br>
-                соціальний аксесуар, зберігши<br>
+                <strong>Задача:</strong> Перетворити фруктові чипси
+                з «корисної звички» на сміливий
+                соціальний аксесуар, зберігши
                 відчуття натуральності продукту.
               </p>
             </div>
@@ -1739,12 +1847,12 @@
               <h3 class="km-heading" data-i18n="km02Heading">2. ВІЗУАЛЬНА СИСТЕМА</h3>
 
               <p class="km-copy km-copy--bar" data-i18n-html="km02Copy">
-                <strong>Контрольований візуальний конфлікт:</strong><br>
-                Система побудована на зіткненні<br>
-                натуральної крафтової фактури<br>
-                з неоновою панк-естетикою<br>
-                (принцип апосематизму<br>
-                – яскравого сигналу, який неможливо<br>
+                <strong>Контрольований візуальний конфлікт:</strong>
+                Система побудована на зіткненні
+                натуральної крафтової фактури
+                з неоновою панк-естетикою
+                (принцип апосематизму
+                – яскравого сигналу, який неможливо
                 проігнорувати на полиці).
               </p>
             </div>
@@ -1794,10 +1902,10 @@
             <h3 class="km-heading" data-i18n="km03Heading">3. ЛІНІЙКА СМАКІВ</h3>
 
             <p class="km-copy km-copy--bar" data-i18n-html="km03Copy">
-              <strong>Масштабування системи:</strong><br>
-              Єдина композиційна сітка й фіксована<br>
-              типографіка тримають впізнаваність бренду,<br>
-              а зміна ілюстрації та неонових акцентів<br>
+              <strong>Масштабування системи:</strong>
+              Єдина композиційна сітка й фіксована
+              типографіка тримають впізнаваність бренду,
+              а зміна ілюстрації та неонових акцентів
               миттєво диференціює смаки в лінійці.
             </p>
 
@@ -1843,10 +1951,10 @@
               <h3 class="km-heading" data-i18n="km04Heading">4. ТЕХНІЧНА ВЕРСТКА</h3>
 
               <p class="km-copy km-copy--bar" data-i18n-html="km04Copy">
-                <strong>Дисципліна поліграфії:</strong> Зворот пакування<br>
-                спроєктований із фокусом на читабельність<br>
-                дрібного кегля на крафтовій текстурі: чітка<br>
-                ієрархія складу, таблиця харчової цінності<br>
+                <strong>Дисципліна поліграфії:</strong> Зворот пакування
+                спроєктований із фокусом на читабельність
+                дрібного кегля на крафтовій текстурі: чітка
+                ієрархія складу, таблиця харчової цінності
                 (GDA) та технічні знаки маркування.
               </p>
             </div>
@@ -1884,9 +1992,9 @@
             <h3 class="km-heading" data-i18n="km05Heading">5. ВЕКТОРНА ІЛЮСТРАЦІЯ</h3>
 
             <p class="km-copy km-copy--bar" data-i18n-html="km05Copy">
-              <strong>Кастомна графіка (Adobe Illustrator):</strong><br>
-              Замість стокових фото фруктів розроблено серію контрастних векторних<br>
-              ілюстрацій із зернистою текстурою, які працюють і на пакуванні,<br>
+              <strong>Кастомна графіка (Adobe Illustrator):</strong>
+              Замість стокових фото фруктів розроблено серію контрастних векторних
+              ілюстрацій із зернистою текстурою, які працюють і на пакуванні,
               і як самостійні елементи мерчу чи соцмереж.
             </p>
           </div>
@@ -1914,12 +2022,12 @@
             <h3 class="km-heading" data-i18n="km06Heading">6. ПРОДУКТ</h3>
 
             <p class="km-copy km-copy--bar" data-i18n-html="km06Copy">
-              <strong>Соціальний контекст:</strong><br>
-              У реальному просторі пакування<br>
-              працює як візуальний маркер<br>
-              ідентичності – контрастний,<br>
-              тактильний і впізнаваний<br>
-              поза межами полиці<br>
+              <strong>Соціальний контекст:</strong>
+              У реальному просторі пакування
+              працює як візуальний маркер
+              ідентичності – контрастний,
+              тактильний і впізнаваний
+              поза межами полиці
               супермаркету.
             </p>
 
@@ -1998,8 +2106,66 @@
           <img class="km-sticker km-flash km-06__burst-pink" data-src="assets/cases/kontsentrat/stickers/vector-12.svg" alt="" aria-hidden="true" width="76" height="51" loading="lazy" decoding="async">
           <img class="km-sticker km-peel km-06__chip" data-src="assets/cases/kontsentrat/stickers/group-1653.svg" alt="Наліпка бананова скибка" width="47" height="43" loading="lazy" decoding="async">
         </section>
+
+        <footer class="case-modal-nav case-modal-nav--kontsentrat" data-i18n-aria="ariaModalNav" aria-label="Навігація кейсом">
+          <div class="case-modal-nav__contacts">
+            <span class="case-modal-nav__label" data-i18n="modalDiscuss">Обговорити проєкт:</span>
+            <div class="case-modal-nav__links">
+              <a
+                class="case-modal-nav__contact"
+                href="https://t.me/Stasya_cult"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Telegram</a>
+              <span class="case-modal-nav__dot" aria-hidden="true">•</span>
+              <button
+                type="button"
+                class="case-modal-nav__contact case-modal-nav__contact--copy"
+                data-copy-email="stasya.cult.design@gmail.com"
+                data-i18n-aria="ariaCopyEmail"
+                aria-label="Скопіювати email"
+              >stasya.cult.design@gmail.com</button>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="case-modal-nav__next"
+            data-next-case="kafedra"
+          >
+            <span data-i18n="modalNextCase">Наступний кейс →</span>
+          </button>
+        </footer>
       </article>
     </div>
+  </div>
+
+  <div
+    class="lightbox"
+    id="image-lightbox"
+    data-lightbox
+    role="dialog"
+    aria-modal="true"
+    data-i18n-aria="ariaLightbox"
+    aria-label="Перегляд зображення"
+    hidden
+  >
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <button
+      type="button"
+      class="lightbox__close"
+      data-lightbox-close
+      data-i18n-aria="ariaLightboxClose"
+      aria-label="Закрити зображення"
+    >
+      <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M2.5 2.5L13.5 13.5M13.5 2.5L2.5 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" data-lightbox-img alt="">
+      <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+    </figure>
   </div>
 
   <script src="script.js"></script>

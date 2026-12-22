@@ -7,81 +7,100 @@ const TRANSLATIONS = {
     navCases: 'КЕЙСИ',
     navContacts: 'КОНТАКТИ',
     navWrite: 'НАПИСАТИ',
-    heroName: 'ЛИТВИНЕНКО<br>СТАНІСЛАВА ЛЕСІЇВНА',
+    heroName: '<span class="hero__name-line">ЛИТВИНЕНКО</span> <span class="hero__name-line">СТАНІСЛАВА ЛЕСІЇВНА</span>',
     heroRole: 'GRAPHIC & COMMUNICATION DESIGNER • ART DIRECTION • PACKAGING',
     ctaCases: 'Дивитись кейси ↓',
     ctaWork: 'Part-time / Проєкти',
+    heroStatus: 'Відкрита до part-time · Q1 2027',
     heroQuote:
-      'Дизайн – це зрозуміти,<br>як мислить аудиторія,<br>і перекласти це візуально.',
+      'Дизайн – це зрозуміти, як мислить аудиторія, і перекласти це візуально.',
     heroBio:
       'Я графічна дизайнерка з бекграундом у соціології <em>(НаУКМА)</em>. Замість творчого хаосу я вибудовую зрозумілі правила: препарую контекст, тримаю сітку і перекладаю складні сенси у візуал, який не губиться ні в стрічці, ні на полиці.',
     casesHeading: 'Дивіться кейси',
     kafedraMeta: 'SMM DESIGN SYSTEM • ART DIRECTION • 2026',
-    kafedraTitle: 'КАФЕДРА СОЦІОЛОГІЇ<br>НаУКМА',
+    kafedraTitle: 'КАФЕДРА СОЦІОЛОГІЇ НаУКМА',
     kafedraDesc:
-      'Як перетворити хаотичну університетську сторінку<br>на цілісний медіапродукт із 64+ тис. органічних переглядів<br>– і вивести стиль у друк (сертифікати з тисненням та мерч).',
-    kafedraStat1: 'переглядів<br>за 90 днів (+59,6%)',
-    kafedraStat2: 'приріст читачів<br>(з 478 до 534)',
+      'Як перетворити хаотичну університетську сторінку на цілісний медіапродукт із 64+ тис. органічних переглядів – і вивести стиль у друк (сертифікати з тисненням та мерч).',
+    kafedraStat1: 'переглядів за 90 днів (+59,6%)',
+    kafedraStat2: 'приріст читачів (з 478 до 534)',
     caseMore: 'Детальніше про кейс',
     fsnstMeta: 'ART DIRECTION • DESIGN SYSTEM • SMM STRATEGY • 2026',
     fsnstTitle: '<span class="fsnst__title-accent">ФСНСТ</span> НаУКМА',
     fsnstDesc:
-      'Візуальна система з нуля для цілого факультету: <br>Tone of Voice, правила роботи з образами <br>та конструктор у Figma, у якому команда збирає <br>пост за 20-30 хвилин.',
+      'Візуальна система з нуля для цілого факультету: Tone of Voice, правила роботи з образами та конструктор у Figma, у якому команда збирає пост за 20-30 хвилин.',
     kontsMeta: 'PACKAGING DESIGN·BRAND IDENTITY·ILLUSTRATION·2026',
     kontsDesc:
-      'Концепт пакування натуральних чипсів для Gen Z: <br>контрольований конфлікт крафту й неонового панку <br>щоб пробити «банерну сліпоту» <br>полиць здорового харчування.',
+      'Концепт пакування натуральних чипсів для Gen Z: контрольований конфлікт крафту й неонового панку щоб пробити «банерну сліпоту» полиць здорового харчування.',
     aboutHeading: 'ДО СПРАВИ',
     aboutP1:
-      'Шукаю команду або проєкти формату <strong>part-time</strong>, <br>де цінують системність, живий діалог без канцеляриту <br>й дизайн із характером.',
+      'Шукаю команду або проєкти формату <strong>part-time</strong>, де цінують системність, живий діалог без канцеляриту й дизайн із характером.',
     aboutP2:
-      'Найкраще працюю там, де треба навести лад у хаосі <br>або зробити складне зрозумілим:',
+      'Найкраще працюю там, де треба навести лад у хаосі або зробити складне зрозумілим:',
     aboutList:
-      '<li><strong>SMM-системи та шаблони у Figma,</strong> <br>які не ламаються в руках команди;</li><li><strong>візуалізація досліджень, даних і текстів</strong> <br>для НГО, EdTech та медіа;</li><li><strong>пакування, мерч і поліграфія</strong> <br>– від концепту до технічної підготовки під друк.</li>',
+      '<li><strong>SMM-системи та шаблони у Figma,</strong> які не ламаються в руках команди;</li><li><strong>візуалізація досліджень, даних і текстів</strong> для НГО, EdTech та медіа;</li><li><strong>пакування, мерч і поліграфія</strong> – від концепту до технічної підготовки під друк.</li>',
     aboutP3:
-      'Якщо вам потрібна дизайнерка, яка не просто <br>«посуне макет», а розбереться в контексті <br>й збере робочу систему – пишіть.',
+      'Якщо вам потрібна дизайнерка, яка не просто «посуне макет», а розбереться в контексті й збере робочу систему – пишіть.',
     aboutTools: 'Інструменти',
+    cvHeading: 'Резюме (PDF)',
+    cvUa: 'Завантажити CV (UA)',
+    cvEn: 'Download CV (EN)',
     aboutFarewell: 'ДО ЗУСТРІЧі!',
     footerBlogLabel: 'Блог про пакування та візуал:',
     modalClose: 'Закрити кейс',
+    modalDiscuss: 'Обговорити проєкт:',
+    modalNextCase: 'Наступний кейс →',
+    ariaBrandTop: 'Литвиненко Станіслава Лесіївна — на початок',
+    ariaMainNav: 'Основна навігація',
+    ariaLangSwitch: 'Перемикач мови',
+    ariaKafFeed: 'Приклади дописів стрічки Кафедри соціології НаУКМА',
+    ariaBananaPeel: 'Відклеїти наліпку банан',
+    ariaAboutLike: 'Натисніть, щоб поставити лайк фото',
+    ariaBackToTop: 'Повернутися нагору',
+    ariaModalNav: 'Навігація кейсом',
+    ariaCopyEmail: 'Скопіювати email',
+    ariaLightbox: 'Перегляд зображення',
+    ariaLightboxClose: 'Закрити зображення',
+    emailCopied: 'Скопійовано ✓',
+    peelPrefix: 'Відклеїти',
 
     // Kafedra Case Study Modal
-    kafHeroTitle: 'КАФЕДРА СОЦІОЛОГІЇ<br>НаУКМА',
-    kafHeroSubtitle: 'редизайн соцмереж<br>та візуальна система',
+    kafHeroTitle: 'КАФЕДРА СОЦІОЛОГІЇ НаУКМА',
+    kafHeroSubtitle: 'редизайн соцмереж та візуальна система',
     kafHeroDesc:
-      'Комплексний редизайн, уніфікація візуальної мови <br>та артдирекшн цифрової репрезентації кафедри <br>соціології Києво-Могилянської академії <br>(НаУКМА, 2026), спрямовані на перетворення <br>сторінки на цілісний медіапродукт.',
+      'Комплексний редизайн, уніфікація візуальної мови та артдирекшн цифрової репрезентації кафедри соціології Києво-Могилянської академії (НаУКМА, 2026), спрямовані на перетворення сторінки на цілісний медіапродукт.',
     kafHeroRole:
-      '<strong>Роль:</strong> Head of SMM &amp; Lead Graphic Designer <br>(артдирекшн, конструювання дизайн-системи, <br>верстка ключових каруселей та фінальне редакційне вичитування)',
+      '<strong>Роль:</strong> Head of SMM &amp; Lead Graphic Designer (артдирекшн, конструювання дизайн-системи, верстка ключових каруселей та фінальне редакційне вичитування)',
     kaf01Heading: 'КОНТЕКСТ І ПРОБЛЕМА',
     kaf01P1:
-      '<strong>Було:</strong> Попри високу якість самого освітнього продукту, <br>сторінка кафедри не мала єдиної візуальної мови, через що кожен <br>допис створювався ситуативно в хаотичних палітрах, шрифтах і <br>форматах – від випадкових знімків з аудиторій до відверто <br>несумісних шаблонів. Як наслідок, змістовний академічний контент <br>розчинявся в алгоритмічній стрічці й не генерував органічного <br>поширення.',
+      '<strong>Було:</strong> Попри високу якість самого освітнього продукту, сторінка кафедри не мала єдиної візуальної мови, через що кожен допис створювався ситуативно в хаотичних палітрах, шрифтах і форматах – від випадкових знімків з аудиторій до відверто несумісних шаблонів. Як наслідок, змістовний академічний контент розчинявся в алгоритмічній стрічці й не генерував органічного поширення.',
     kaf01P2:
-      '<strong>Задача:</strong> Очолити <em>SMM</em>-команду та, відштовхуючись від наявного <br>візуального імпульсу, «вичистити» його від випадкових нашарувань <br>і перетворити на відтворювану дизайн-систему для структурування <br>освітнього контенту й інституційних новин.',
+      '<strong>Задача:</strong> Очолити <em>SMM</em>-команду та, відштовхуючись від наявного візуального імпульсу, «вичистити» його від випадкових нашарувань і перетворити на відтворювану дизайн-систему для структурування освітнього контенту й інституційних новин.',
     kaf01P3:
-      '<strong>Мої зони відповідальності:</strong> делегування й розподіл завдань, <br>формалізація правил верстки у Figma, онбординг і навчання <br>нових дизайнерок/-ів, виробництво ключових каруселей <br>та фінальний контроль якості (art direction).',
+      '<strong>Мої зони відповідальності:</strong> делегування й розподіл завдань, формалізація правил верстки у Figma, онбординг і навчання нових дизайнерок/-ів, виробництво ключових каруселей та фінальний контроль якості (art direction).',
     kaf02Heading: 'ВІЗУАЛЬНА СИСТЕМА',
     kaf02Desc:
-      'Побудувала стиль на контрасті глибокого синього та світлого кольорів <br>з двома акцентними кольорами. Єдина типографіка, велика наскрізна <br>нумерація слайдів та чіткі правила роботи з фото дозволяють <br>поєднувати академічні анонси з попкультурними темами.',
+      'Побудувала стиль на контрасті глибокого синього та світлого кольорів з двома акцентними кольорами. Єдина типографіка, велика наскрізна нумерація слайдів та чіткі правила роботи з фото дозволяють поєднувати академічні анонси з попкультурними темами.',
     kaf02FontsLabel: 'ШРИФТИ:',
     kaf03Heading: 'АДАПТАЦІЯ ПІД РІЗНІ ФОРМАТИ',
     kaf03Cap1:
-      '<strong>Інституційні новини:</strong> шаблони <br>для захистів дисертацій і подій, <br>що зберігають серйозність бренду.',
+      '<strong>Інституційні новини:</strong> шаблони для захистів дисертацій і подій, що зберігають серйозність бренду.',
     kaf03Cap2:
-      '<strong>Наукпоп і дослідження:</strong> верстка <br>для перекладу складних соціологічних <br>текстів у формат каруселей.',
+      '<strong>Наукпоп і дослідження:</strong> верстка для перекладу складних соціологічних текстів у формат каруселей.',
     kaf03Cap3:
-      '<strong>Залучення аудиторії:</strong> візуальні метафори <br>та інтерактивні рубрики для органічного <br>поширення серед студентів.',
-    kaf04Heading: 'ВІЗУАЛІЗАЦІЯ СОЦІОЛОГІЧНИХ<br>ДОСЛІДЖЕНЬ',
+      '<strong>Залучення аудиторії:</strong> візуальні метафори та інтерактивні рубрики для органічного поширення серед студентів.',
+    kaf04Heading: 'ВІЗУАЛІЗАЦІЯ СОЦІОЛОГІЧНИХ ДОСЛІДЖЕНЬ',
     kaf04Desc:
-      'Академічні соцмережі зазвичай грішать «стінами» сухого тексту. <br>У серії за дисертацією Едема Галімова я перевела цифри опитувань <br>у графіки в кольорах кафедри та розбила висновки на короткі картки.',
+      'Академічні соцмережі зазвичай грішать «стінами» сухого тексту. У серії за дисертацією Едема Галімова я перевела цифри опитувань у графіки в кольорах кафедри та розбила висновки на короткі картки.',
     kaf05Heading: 'РИТМ, ТИПОГРАФІКА ТА МЕТАФОРИ',
     kaf05P1:
-      'На обкладинку виносимо <br>чіпку візуальну метафору <br>й коротке питання, <br>щоб зупинити скрол.',
+      'На обкладинку виносимо чіпку візуальну метафору й коротке питання, щоб зупинити скрол.',
     kaf05P2:
-      'Усередині каруселі <br>чергуємо темні та світлі <br>фони, щоб око <br>не втомлювалося <br>від тексту.',
-    kaf06Heading: 'СТРІЧКА ПІСЛЯ<br>ВПРОВАДЖЕННЯ СИСТЕМИ',
+      'Усередині каруселі чергуємо темні та світлі фони, щоб око не втомлювалося від тексту.',
+    kaf06Heading: 'СТРІЧКА ПІСЛЯ ВПРОВАДЖЕННЯ СИСТЕМИ',
     kaf06List:
-      '<li>Єдина візуальна ідентичність у постах та Highlights.</li><li>Чітке розмежування інформаційних і розважальних рубрик <br>без візуального шуму.</li><li>Прискорення виробництва контенту командою завдяки <br>зафіксованим шаблонам у Figma.</li>',
+      '<li>Єдина візуальна ідентичність у постах та Highlights.</li><li>Чітке розмежування інформаційних і розважальних рубрик без візуального шуму.</li><li>Прискорення виробництва контенту командою завдяки зафіксованим шаблонам у Figma.</li>',
     kaf07Heading:
-      'РЕЗУЛЬТАТИ<br><span class="kaf-07__subhead">(ОРГАНІЧНЕ ЗРОСТАННЯ ЗА 90 ДНІВ)</span>',
+      'РЕЗУЛЬТАТИ <span class="kaf-07__subhead">(ОРГАНІЧНЕ ЗРОСТАННЯ ЗА 90 ДНІВ)</span>',
     kaf07Label1: '– переглядів за 90 днів (+59,6%)',
     kaf07Label2: '– приріст читачів (із 478 до 534 підписників)',
     kaf07Unit1: 'переглядів',
@@ -89,75 +108,75 @@ const TRANSLATIONS = {
     kaf07Unit3: 'пересилань',
     kaf07Sublabel: '– результат каруселі «Як пережити сесію?»',
     kaf07Note:
-      'Понад 95% взаємодій на сторінці генерують саме графічні каруселі, <br>а половину охоплень забезпечують репости серед непідписників.',
-    kaf08Heading: 'ПОЛІГРАФІЯ:<br>СЕРТИФІКАТИ',
+      'Понад 95% взаємодій на сторінці генерують саме графічні каруселі, а половину охоплень забезпечують репости серед непідписників.',
+    kaf08Heading: 'ПОЛІГРАФІЯ: СЕРТИФІКАТИ',
     kaf08Lead:
-      '<strong>Нагородні сертифікати (препрес і тиснення фольгою)</strong> <br>Серія іменних дипломів для спільних конкурсів <br>кафедри соціології НаУКМА та КМІС <br><em>імені Валерія Хмелька й Володимира Оссовського (2026).</em>',
+      '<strong>Нагородні сертифікати (препрес і тиснення фольгою)</strong> Серія іменних дипломів для спільних конкурсів кафедри соціології НаУКМА та КМІС <em>імені Валерія Хмелька й Володимира Оссовського (2026).</em>',
     kaf08List:
-      '<li><strong>Візуал:</strong> бароковий орнаментальний каркас <br>(відсилка до 400-річної історії Академії), <br>графічні портрети соціологів <br>та каліграфічний акцент на іменах переможниць.</li><li><strong>Технічна реалізація:</strong> розділення візуалу <br>для магістерського (темна база + срібне тиснення) <br>й бакалаврського (світла база + чорне тиснення) рівнів; <br>повна додрукарська підготовка макетів <br>під вибіркове тиснення фольгою та супровід у друкарні.</li>',
-    kaf09Heading: 'ПОЛІГРАФІЯ:<br>НАЛІПКИ',
+      '<li><strong>Візуал:</strong> бароковий орнаментальний каркас (відсилка до 400-річної історії Академії), графічні портрети соціологів та каліграфічний акцент на іменах переможниць.</li><li><strong>Технічна реалізація:</strong> розділення візуалу для магістерського (темна база + срібне тиснення) й бакалаврського (світла база + чорне тиснення) рівнів; повна додрукарська підготовка макетів під вибіркове тиснення фольгою та супровід у друкарні.</li>',
+    kaf09Heading: 'ПОЛІГРАФІЯ: НАЛІПКИ',
     kaf09Lead:
-      '<strong>Мерч для спільноти (стікерпак з висічкою)</strong> <br>Стікерпак, побудований на локальних кодах <br>і професійному гуморі соціологів <br>(«мультипарадигма», «соціологічна оптика», <br>архітектурна графіка корпусу НаУКМА).',
+      '<strong>Мерч для спільноти (стікерпак з висічкою)</strong> Стікерпак, побудований на локальних кодах і професійному гуморі соціологів («мультипарадигма», «соціологічна оптика», архітектурна графіка корпусу НаУКМА).',
     kaf09List:
-      '<li><strong>Задача:</strong> посилити відчуття приналежності <br>серед студентів та абітурієнтів <br>без шаблонного офіціозу.</li><li><strong>Технічна реалізація:</strong> векторна ілюстрація, <br>підготовка контурів порізки (kiss-cut) <br>та кольороподіл під друк.</li>',
+      '<li><strong>Задача:</strong> посилити відчуття приналежності серед студентів та абітурієнтів без шаблонного офіціозу.</li><li><strong>Технічна реалізація:</strong> векторна ілюстрація, підготовка контурів порізки (kiss-cut) та кольороподіл під друк.</li>',
 
     // FSNST Case Study Modal
     fmHeroTitle:
-      'МАСШТАБУВАННЯ:<br>РЕДИЗАЙН ФАКУЛЬТЕТУ<br>(<span class="fm-hero__accent">ФСНСТ</span>)',
+      'МАСШТАБУВАННЯ: РЕДИЗАЙН ФАКУЛЬТЕТУ (<span class="fm-hero__accent">ФСНСТ</span>)',
     fmHeroDesc1:
-      'Комплексна розробка візуальної айдентики, <br>комунікаційної стратегії та модульних шаблонів <br>для Факультету соціальних наук і соціальних технологій <br>Києво-Могилянської академії.',
+      'Комплексна розробка візуальної айдентики, комунікаційної стратегії та модульних шаблонів для Факультету соціальних наук і соціальних технологій Києво-Могилянської академії.',
     fmHeroDesc2:
-      'Проєкт став наступним етапом масштабування після <br>редизайну кафедри соціології.',
+      'Проєкт став наступним етапом масштабування після редизайну кафедри соціології.',
     fmHeroRole:
-      '<strong>Роль:</strong> Head of SMM &amp; Art Director <br>(дизайн-система з нуля, гайдлайн і Tone of Voice, <br>бібліотека шаблонів у Figma, організація процесів команди)',
+      '<strong>Роль:</strong> Head of SMM &amp; Art Director (дизайн-система з нуля, гайдлайн і Tone of Voice, бібліотека шаблонів у Figma, організація процесів команди)',
     fmContextHeading: 'КОНТЕКСТ І ПРОБЛЕМА',
     fmContextP1:
-      '<strong>Контекст:</strong> ФСНСТ об’єднує три напрями <br>(соціологія, політологія, PR), деканат і студентські ініціативи. <br>Сторінка має працювати як єдина «комунікаційна парасолька» <br>та інформаційний хаб, щоб події не губилися в локальних чатах <br>і розсилках.',
+      '<strong>Контекст:</strong> ФСНСТ об’єднує три напрями (соціологія, політологія, PR), деканат і студентські ініціативи. Сторінка має працювати як єдина «комунікаційна парасолька» та інформаційний хаб, щоб події не губилися в локальних чатах і розсилках.',
     fmContextP2:
-      '<strong>Було:</strong> Попередня стрічка не мала зафіксованих норм: <br>випадкові шрифти, неунормовані кольори, несумісні формати <br>й відсутність ієрархії створювали візуальний шум. <br>Через складність ручної верстки студентські SMM-команди <br>швидко вигорали.',
+      '<strong>Було:</strong> Попередня стрічка не мала зафіксованих норм: випадкові шрифти, неунормовані кольори, несумісні формати й відсутність ієрархії створювали візуальний шум. Через складність ручної верстки студентські SMM-команди швидко вигорали.',
     fmContextP3:
-      '<strong>Задача:</strong> Спроєктувати з нуля стриману інституційну систему, <br>позбавлену бюрократичного офіціозу, та алгоритмізувати <br>виробництво контенту так, щоб будь-який дизайнер команди <br>збирав типовий макет у Figma за 20-30 хвилин.',
+      '<strong>Задача:</strong> Спроєктувати з нуля стриману інституційну систему, позбавлену бюрократичного офіціозу, та алгоритмізувати виробництво контенту так, щоб будь-який дизайнер команди збирав типовий макет у Figma за 20-30 хвилин.',
     fmContextP4:
-      '<strong>Комунікаційна рамка (Tone of Voice):</strong> <br>Архетип «Сучасний літописець + Деканат, близький до студентства» <br>– інклюзивна мова, активна дія та чітка навігація без канцеляриту <br>й вузьколокального сленгу однієї кафедри.',
+      '<strong>Комунікаційна рамка (Tone of Voice):</strong> Архетип «Сучасний літописець + Деканат, близький до студентства» – інклюзивна мова, активна дія та чітка навігація без канцеляриту й вузьколокального сленгу однієї кафедри.',
     fmSystemHeading: 'ВІЗУАЛЬНА СИСТЕМА',
     fmSystemP1:
-      '<strong>Каркас і навігація:</strong> Тонка периметральна рамка, <br>яку «пробивають» ключові акценти; фіксований логотип ФСНСТ <br>у правому нижньому куті та 10-променева геральдична зірка <br>для керування траєкторією погляду.',
+      '<strong>Каркас і навігація:</strong> Тонка периметральна рамка, яку «пробивають» ключові акценти; фіксований логотип ФСНСТ у правому нижньому куті та 10-променева геральдична зірка для керування траєкторією погляду.',
     fmSystemP2:
-      '<strong>Моногарнітурна типографіка:</strong> Виключно <span class="fm-kyiv-sample">Kyiv Type Sans</span> <br>без сторонніх шрифтів – ієрархія тримається на масштабі, <br>жирності та контрасті трьох базових кольорів <br>(глибокий академічний синій, світлий паперовий, <br>вохристий жовтий).',
+      '<strong>Моногарнітурна типографіка:</strong> Виключно <span class="fm-kyiv-sample">Kyiv Type Sans</span> без сторонніх шрифтів – ієрархія тримається на масштабі, жирності та контрасті трьох базових кольорів (глибокий академічний синій, світлий паперовий, вохристий жовтий).',
     fmSystemP3:
-      '<strong>Логіка образів:</strong> Чіткий розподіл за типом події <br>– реальні фото для персоналізованих приводів <br>(лекції, нагородження) та історичні постаті <br>(бібліотека у Figma) для загальних оголошень.',
+      '<strong>Логіка образів:</strong> Чіткий розподіл за типом події – реальні фото для персоналізованих приводів (лекції, нагородження) та історичні постаті (бібліотека у Figma) для загальних оголошень.',
     fmSystemP4:
-      '<strong>AI Hygiene:</strong> Сувора заборона генеративних ШІ-ілюстрацій; <br>інструменти ШІ дозволені виключно для технічної ретуші та <br>відновлення країв реальних фото й архівних сканів.',
+      '<strong>AI Hygiene:</strong> Сувора заборона генеративних ШІ-ілюстрацій; інструменти ШІ дозволені виключно для технічної ретуші та відновлення країв реальних фото й архівних сканів.',
 
     // Kontsentrat Case Study Modal
     kmHeroDesc:
-      '<p>Дизайн пакування та візуальна айдентика. <br>Концепт пакування натуральних фруктових <br>чипсів для аудиторії Gen Z.</p><p>Айдентика побудована на контрольованому <br>візуальному конфлікті крафту та панку, <br>щоб пробити «банерну сліпоту» <br>полиць здорового харчування.</p>',
+      '<p>Дизайн пакування та візуальна айдентика. Концепт пакування натуральних фруктових чипсів для аудиторії Gen Z.</p><p>Айдентика побудована на контрольованому візуальному конфлікті крафту та панку, щоб пробити «банерну сліпоту» полиць здорового харчування.</p>',
     kmHeroRole:
-      '<strong>Роль:</strong> Graphic Designer <br>(стратегія, дизайн пакування, векторна ілюстрація, додрукарська верстка)',
+      '<strong>Роль:</strong> Graphic Designer (стратегія, дизайн пакування, векторна ілюстрація, додрукарська верстка)',
     kmHeroConcept: 'Концепт · 2026',
     km01Heading: '1. КОНТЕКСТ І ПРОБЛЕМА',
     km01P1:
-      '<strong>Проблема:</strong> Здорові снеки на полицях зазвичай <br>використовують стерильний еко-мінімалізм. <br>Для аудиторії Gen Z це створює «банерну сліпоту»: <br>продукт зчитується як нудна дієтична добавка, <br>а не бажана покупка.',
+      '<strong>Проблема:</strong> Здорові снеки на полицях зазвичай використовують стерильний еко-мінімалізм. Для аудиторії Gen Z це створює «банерну сліпоту»: продукт зчитується як нудна дієтична добавка, а не бажана покупка.',
     km01P2:
-      '<strong>Задача:</strong> Перетворити фруктові чипси <br>з «корисної звички» на сміливий <br>соціальний аксесуар, зберігши <br>відчуття натуральності продукту.',
+      '<strong>Задача:</strong> Перетворити фруктові чипси з «корисної звички» на сміливий соціальний аксесуар, зберігши відчуття натуральності продукту.',
     km02Heading: '2. ВІЗУАЛЬНА СИСТЕМА',
     km02Copy:
-      '<strong>Контрольований візуальний конфлікт:</strong> <br>Система побудована на зіткненні <br>натуральної крафтової фактури <br>з неоновою панк-естетикою <br>(принцип апосематизму <br>– яскравого сигналу, який неможливо <br>проігнорувати на полиці).',
+      '<strong>Контрольований візуальний конфлікт:</strong> Система побудована на зіткненні натуральної крафтової фактури з неоновою панк-естетикою (принцип апосематизму – яскравого сигналу, який неможливо проігнорувати на полиці).',
     km02Fonts: 'Шрифти: <strong class="km-02__akt">Akt</strong>',
     km02Palette: 'Колірна гама:',
     km02Kraft: 'КРАФТ',
     km03Heading: '3. ЛІНІЙКА СМАКІВ',
     km03Copy:
-      '<strong>Масштабування системи:</strong> <br>Єдина композиційна сітка й фіксована <br>типографіка тримають впізнаваність бренду, <br>а зміна ілюстрації та неонових акцентів <br>миттєво диференціює смаки в лінійці.',
+      '<strong>Масштабування системи:</strong> Єдина композиційна сітка й фіксована типографіка тримають впізнаваність бренду, а зміна ілюстрації та неонових акцентів миттєво диференціює смаки в лінійці.',
     km04Heading: '4. ТЕХНІЧНА ВЕРСТКА',
     km04Copy:
-      '<strong>Дисципліна поліграфії:</strong> Зворот пакування <br>спроєктований із фокусом на читабельність <br>дрібного кегля на крафтовій текстурі: чітка <br>ієрархія складу, таблиця харчової цінності <br>(GDA) та технічні знаки маркування.',
+      '<strong>Дисципліна поліграфії:</strong> Зворот пакування спроєктований із фокусом на читабельність дрібного кегля на крафтовій текстурі: чітка ієрархія складу, таблиця харчової цінності (GDA) та технічні знаки маркування.',
     km05Heading: '5. ВЕКТОРНА ІЛЮСТРАЦІЯ',
     km05Copy:
-      '<strong>Кастомна графіка (Adobe Illustrator):</strong> <br>Замість стокових фото фруктів розроблено серію контрастних векторних <br>ілюстрацій із зернистою текстурою, які працюють і на пакуванні, <br>і як самостійні елементи мерчу чи соцмереж.',
+      '<strong>Кастомна графіка (Adobe Illustrator):</strong> Замість стокових фото фруктів розроблено серію контрастних векторних ілюстрацій із зернистою текстурою, які працюють і на пакуванні, і як самостійні елементи мерчу чи соцмереж.',
     km06Heading: '6. ПРОДУКТ',
     km06Copy:
-      '<strong>Соціальний контекст:</strong> <br>У реальному просторі пакування <br>працює як візуальний маркер <br>ідентичності – контрастний, <br>тактильний і впізнаваний <br>поза межами полиці <br>супермаркету.',
+      '<strong>Соціальний контекст:</strong> У реальному просторі пакування працює як візуальний маркер ідентичності – контрастний, тактильний і впізнаваний поза межами полиці супермаркету.',
   },
   en: {
     title: 'Stanislava Lytvynenko — Graphic & Communication Designer',
@@ -165,158 +184,264 @@ const TRANSLATIONS = {
     navCases: 'CASES',
     navContacts: 'CONTACTS',
     navWrite: 'CONTACT',
-    heroName: 'LYTVYNENKO<br>STANISLAVA',
+    heroName: '<span class="hero__name-line">STANISLAVA</span> <span class="hero__name-line">LYTVYNENKO</span>',
     heroRole: 'GRAPHIC & COMMUNICATION DESIGNER • ART DIRECTION • PACKAGING',
     ctaCases: 'View cases ↓',
     ctaWork: 'Part-time / Projects',
+    heroStatus: 'Open for part-time · Q1 2027',
     heroQuote:
-      'Design is understanding<br>how the audience thinks,<br>and translating it visually.',
+      'Design is understanding how the audience thinks, and translating it visually.',
     heroBio:
       'I am a graphic designer with a background in sociology <em>(NaUKMA)</em>. Instead of creative chaos, I build clear systems: dissecting context, holding the grid, and turning complex ideas into visuals that stand out both in the feed and on the shelf.',
     casesHeading: 'View cases',
     kafedraMeta: 'SMM DESIGN SYSTEM • ART DIRECTION • 2026',
-    kafedraTitle: 'SOCIOLOGY DEPARTMENT<br>NaUKMA',
+    kafedraTitle: 'SOCIOLOGY DEPARTMENT NaUKMA',
     kafedraDesc:
-      'Turning a chaotic university social page into a cohesive<br>media product with 64K+ organic views – and extending<br>the identity into print (embossed certificates &amp; merch).',
-    kafedraStat1: 'views<br>in 90 days (+59.6%)',
-    kafedraStat2: 'follower growth<br>(from 478 to 534)',
+      'Turning a chaotic university social page into a cohesive media product with 64K+ organic views – and extending the identity into print (embossed certificates &amp; merch).',
+    kafedraStat1: 'views in 90 days (+59.6%)',
+    kafedraStat2: 'follower growth (from 478 to 534)',
     caseMore: 'View case study',
     fsnstMeta: 'ART DIRECTION • DESIGN SYSTEM • SMM STRATEGY • 2026',
     fsnstTitle: '<span class="fsnst__title-accent">FSNST</span> NaUKMA',
     fsnstDesc:
-      'A visual system built from scratch for an entire faculty: <br>Tone of Voice, imagery guidelines, <br>and a Figma builder enabling the team to assemble <br>a post in 20–30 minutes.',
+      'A visual system built from scratch for an entire faculty: Tone of Voice, imagery guidelines, and a Figma builder enabling the team to assemble a post in 20–30 minutes.',
     kontsMeta: 'PACKAGING DESIGN·BRAND IDENTITY·ILLUSTRATION·2026',
     kontsDesc:
-      'Packaging concept for natural fruit chips for Gen Z: <br>a controlled clash of raw kraft and neon punk <br>to break through the “banner blindness” <br>of healthy snack shelves.',
+      'Packaging concept for natural fruit chips for Gen Z: a controlled clash of raw kraft and neon punk to break through the “banner blindness” of healthy snack shelves.',
     aboutHeading: 'TO THE POINT',
     aboutP1:
-      'Looking for a team or <strong>part-time</strong> projects <br>that value systems thinking, honest dialogue without jargon, <br>and design with character.',
+      'Looking for a team or <strong>part-time</strong> projects that value systems thinking, honest dialogue without jargon, and design with character.',
     aboutP2:
-      'I work best where chaos needs structure <br>or complex ideas need visual clarity:',
+      'I work best where chaos needs structure or complex ideas need visual clarity:',
     aboutList:
-      '<li><strong>SMM systems &amp; Figma templates</strong> <br>that never break in the team’s hands;</li><li><strong>research, data &amp; editorial visualization</strong> <br>for NGOs, EdTech, and media;</li><li><strong>packaging, merch &amp; print</strong> <br>– from concept to press-ready prepress.</li>',
+      '<li><strong>SMM systems &amp; Figma templates</strong> that never break in the team’s hands;</li><li><strong>research, data &amp; editorial visualization</strong> for NGOs, EdTech, and media;</li><li><strong>packaging, merch &amp; print</strong> – from concept to press-ready files.</li>',
     aboutP3:
-      'If you need a designer who won’t just <br>“push pixels”, but will dissect the context <br>and build a working system – reach out.',
+      'If you need a designer who won’t just “push pixels”, but will dissect the context and build a working system – reach out.',
     aboutTools: 'Tools',
+    cvHeading: 'Resume / CV (PDF)',
+    cvUa: 'Download CV (UA)',
+    cvEn: 'Download CV (EN)',
     aboutFarewell: 'SEE YOU SOON!',
     footerBlogLabel: 'Packaging & visual blog:',
     modalClose: 'Close case study',
+    modalDiscuss: 'Discuss a project:',
+    modalNextCase: 'Next case →',
+    ariaBrandTop: 'Stanislava Lytvynenko — back to top',
+    ariaMainNav: 'Main navigation',
+    ariaLangSwitch: 'Language switcher',
+    ariaKafFeed: 'Sample feed posts for NaUKMA Sociology Department',
+    ariaBananaPeel: 'Peel banana sticker',
+    ariaAboutLike: 'Click to like the photo',
+    ariaBackToTop: 'Back to top',
+    ariaModalNav: 'Case study navigation',
+    ariaCopyEmail: 'Copy email address',
+    ariaLightbox: 'Image preview',
+    ariaLightboxClose: 'Close image preview',
+    emailCopied: 'Copied ✓',
+    peelPrefix: 'Peel',
 
     // Kafedra Case Study Modal
-    kafHeroTitle: 'SOCIOLOGY DEPARTMENT<br>NaUKMA',
-    kafHeroSubtitle: 'social media redesign<br>&amp; visual system',
+    kafHeroTitle: 'SOCIOLOGY DEPARTMENT NaUKMA',
+    kafHeroSubtitle: 'social media redesign &amp; visual system',
     kafHeroDesc:
-      'Comprehensive redesign, visual language unification, <br>and art direction of the digital presence for the <br>Department of Sociology at Kyiv-Mohyla Academy <br>(NaUKMA, 2026), transforming the page into <br>a cohesive media product.',
+      'Comprehensive redesign, visual language unification, and art direction of the digital presence for the Department of Sociology at Kyiv-Mohyla Academy (NaUKMA, 2026), transforming the page into a cohesive media product.',
     kafHeroRole:
-      '<strong>Role:</strong> Head of SMM &amp; Lead Graphic Designer <br>(art direction, design system architecture, <br>key carousel layout &amp; final editorial review)',
+      '<strong>Role:</strong> Head of SMM &amp; Lead Graphic Designer (art direction, design system architecture, key carousel layout &amp; final editorial review)',
     kaf01Heading: 'CONTEXT & PROBLEM',
     kaf01P1:
-      '<strong>Before:</strong> Despite the high quality of its academic program, <br>the department’s page lacked a unified visual language: every post <br>was assembled ad hoc with random palettes, typefaces, and formats <br>– from casual classroom snapshots to incompatible templates. <br>As a result, meaningful academic content got lost in the feed <br>and failed to generate organic sharing.',
+      '<strong>Before:</strong> Despite the high quality of its academic program, the department’s page lacked a unified visual language: every post was assembled ad hoc with random palettes, typefaces, and formats – from casual classroom snapshots to incompatible templates. As a result, meaningful academic content got lost in the feed and failed to generate organic sharing.',
     kaf01P2:
-      '<strong>Goal:</strong> Lead the <em>SMM</em> team and refine the existing visual <br>spark into a clean, repeatable design system capable of structuring <br>educational content and institutional announcements alike.',
+      '<strong>Goal:</strong> Lead the <em>SMM</em> team and refine the existing visual spark into a clean, repeatable design system capable of structuring educational content and institutional announcements alike.',
     kaf01P3:
-      '<strong>Responsibilities:</strong> task delegation &amp; workflow management, <br>formalizing layout rules in Figma, onboarding and mentoring new <br>designers, crafting flagship carousels, and final art direction.',
+      '<strong>Responsibilities:</strong> task delegation &amp; workflow management, formalizing layout rules in Figma, onboarding and mentoring new designers, crafting flagship carousels, and final art direction.',
     kaf02Heading: 'VISUAL SYSTEM',
     kaf02Desc:
-      'Built on the contrast of deep academic navy and light paper tones <br>paired with two accent colors. Consistent typography, oversized slide <br>numbering, and clear photography rules bridge formal academic <br>announcements with pop-culture storytelling.',
+      'Built on the contrast of deep academic navy and light paper tones paired with two accent colors. Consistent typography, oversized slide numbering, and clear photography rules bridge formal academic announcements with pop-culture storytelling.',
     kaf02FontsLabel: 'FONTS:',
     kaf03Heading: 'FORMAT ADAPTATION',
     kaf03Cap1:
-      '<strong>Institutional news:</strong> structured templates <br>for dissertation defenses and events <br>that preserve academic credibility.',
+      '<strong>Institutional news:</strong> structured templates for dissertation defenses and events that preserve academic credibility.',
     kaf03Cap2:
-      '<strong>Pop-science &amp; research:</strong> editorial layouts <br>translating dense sociological studies <br>into digestible carousel stories.',
+      '<strong>Research &amp; explainers:</strong> editorial layouts translating dense sociological studies into digestible carousel stories.',
     kaf03Cap3:
-      '<strong>Audience engagement:</strong> visual metaphors <br>and interactive rubrics built for organic <br>sharing among students.',
-    kaf04Heading: 'SOCIOLOGICAL RESEARCH<br>VISUALIZATION',
+      '<strong>Audience engagement:</strong> visual metaphors and interactive series built for organic sharing among students.',
+    kaf04Heading: 'SOCIOLOGICAL RESEARCH VISUALIZATION',
     kaf04Desc:
-      'Academic social media often suffers from walls of dry text. <br>In a series based on Edem Halimov’s dissertation, I turned survey data <br>into branded charts and broke key takeaways into scannable cards.',
+      'Academic social media often suffers from walls of dry text. In a series based on Edem Halimov’s dissertation, I turned survey data into branded charts and broke key takeaways into scannable cards.',
     kaf05Heading: 'RHYTHM, TYPOGRAPHY & METAPHORS',
     kaf05P1:
-      'Covers feature a striking <br>visual metaphor and a <br>sharp question to stop <br>the scroll immediately.',
+      'Covers feature a striking visual metaphor and a sharp question to stop the scroll immediately.',
     kaf05P2:
-      'Inside each carousel, we <br>alternate dark and light <br>backgrounds so the eye <br>never fatigues while <br>reading.',
-    kaf06Heading: 'FEED AFTER<br>SYSTEM ROLLOUT',
+      'Inside each carousel, we alternate dark and light backgrounds so the eye never fatigues while reading.',
+    kaf06Heading: 'FEED AFTER SYSTEM ROLLOUT',
     kaf06List:
-      '<li>Unified visual identity across posts and Highlights.</li><li>Clear separation between informational and engaging rubrics <br>with zero visual clutter.</li><li>Faster team content production powered by locked <br>Figma templates.</li>',
+      '<li>Unified visual identity across posts and Highlights.</li><li>Clear separation between informational and engaging formats with zero visual clutter.</li><li>Faster team content production powered by locked Figma templates.</li>',
     kaf07Heading:
-      'RESULTS<br><span class="kaf-07__subhead">(90-DAY ORGANIC GROWTH)</span>',
+      'RESULTS <span class="kaf-07__subhead">(90-DAY ORGANIC GROWTH)</span>',
     kaf07Label1: '– views in 90 days (+59.6%)',
-    kaf07Label2: '– follower growth (from 478 to 534 followers)',
+    kaf07Label2: '– follower growth (from 478 to 534)',
     kaf07Unit1: 'views',
     kaf07Unit2: 'likes',
     kaf07Unit3: 'shares',
     kaf07Sublabel: '– performance of the “How to Survive Finals?” carousel',
     kaf07Note:
-      'Over 95% of all page interactions are driven by graphic carousels, <br>and half of the reach comes from shares among non-followers.',
-    kaf08Heading: 'PRINT DESIGN:<br>CERTIFICATES',
+      'Over 95% of all page interactions are driven by graphic carousels, and half of the reach comes from shares among non-followers.',
+    kaf08Heading: 'PRINT DESIGN: CERTIFICATES',
     kaf08Lead:
-      '<strong>Award certificates (prepress &amp; foil stamping)</strong> <br>A series of personalized diplomas for joint competitions <br>by NaUKMA Sociology Department &amp; KIIS <br><em>honoring Valeriy Khmelko &amp; Volodymyr Ossovskyi (2026).</em>',
+      '<strong>Award certificates (prepress &amp; foil stamping)</strong> A series of personalized diplomas for joint competitions by NaUKMA Sociology Department &amp; KIIS <em>honoring Valeriy Khmelko &amp; Volodymyr Ossovskyi (2026).</em>',
     kaf08List:
-      '<li><strong>Visuals:</strong> baroque ornamental framing <br>(referencing the Academy’s 400-year heritage), <br>graphic portraits of sociologists, <br>and calligraphic emphasis on laureates’ names.</li><li><strong>Production:</strong> distinct visual hierarchy for Master’s <br>(dark stock + silver foil) and Bachelor’s (light stock + <br>black foil) tiers; full prepress setup for selective <br>foil stamping and print-shop supervision.</li>',
-    kaf09Heading: 'PRINT DESIGN:<br>STICKERS',
+      '<li><strong>Visuals:</strong> baroque ornamental framing (referencing the Academy’s 400-year heritage), graphic portraits of sociologists, and calligraphic emphasis on laureates’ names.</li><li><strong>Production:</strong> distinct visual hierarchy for Master’s (dark stock + silver foil) and Bachelor’s (light stock + black foil) tiers; full prepress setup for selective foil stamping and print-shop supervision.</li>',
+    kaf09Heading: 'PRINT DESIGN: STICKERS',
     kaf09Lead:
-      '<strong>Community merch (kiss-cut sticker pack)</strong> <br>A sticker pack built on inside references <br>and sociologists’ professional humor <br>(“multiparadigm”, “sociological optics”, <br>and architectural line art of the NaUKMA campus).',
+      '<strong>Community merch (kiss-cut sticker pack)</strong> A sticker pack built on inside references and sociologists’ professional humor (“multiparadigm”, “sociological optics”, and architectural line art of the NaUKMA campus).',
     kaf09List:
-      '<li><strong>Goal:</strong> strengthen the sense of belonging <br>among students and applicants <br>without stiff institutional clichés.</li><li><strong>Production:</strong> custom vector illustration, <br>kiss-cut die-line preparation, <br>and print color separation.</li>',
+      '<li><strong>Goal:</strong> strengthen the sense of belonging among students and applicants without stiff institutional clichés.</li><li><strong>Production:</strong> custom vector illustration, kiss-cut die-line preparation, and print color separation.</li>',
 
     // FSNST Case Study Modal
     fmHeroTitle:
-      'SCALING UP:<br>FACULTY REDESIGN<br>(<span class="fm-hero__accent">FSNST</span>)',
+      'SCALING UP: FACULTY REDESIGN (<span class="fm-hero__accent">FSNST</span>)',
     fmHeroDesc1:
-      'End-to-end visual identity, communication strategy, <br>and modular template library for the Faculty of <br>Social Sciences and Social Technologies <br>at Kyiv-Mohyla Academy.',
+      'End-to-end visual identity, communication strategy, and modular template library for the Faculty of Social Sciences and Social Technologies at Kyiv-Mohyla Academy.',
     fmHeroDesc2:
-      'The project became the next scaling milestone following <br>the Sociology Department redesign.',
+      'The project became the next scaling milestone following the Sociology Department redesign.',
     fmHeroRole:
-      '<strong>Role:</strong> Head of SMM &amp; Art Director <br>(design system from scratch, guidelines &amp; Tone of Voice, <br>Figma template library, team workflow setup)',
+      '<strong>Role:</strong> Head of SMM &amp; Art Director (design system from scratch, guidelines &amp; Tone of Voice, Figma template library, team workflow setup)',
     fmContextHeading: 'CONTEXT & PROBLEM',
     fmContextP1:
-      '<strong>Context:</strong> FSNST unites three disciplines (sociology, political <br>science, PR), the dean’s office, and student initiatives. <br>The page needed to serve as a unified communication umbrella <br>and information hub so events wouldn’t get lost across local <br>chats and mailing lists.',
+      '<strong>Context:</strong> FSNST unites three disciplines (sociology, political science, PR), the dean’s office, and student initiatives. The page needed to serve as a unified communication hub so events wouldn’t get lost across local chats and mailing lists.',
     fmContextP2:
-      '<strong>Before:</strong> The previous feed lacked standards: random fonts, <br>inconsistent colors, clashing formats, and no clear hierarchy <br>created visual noise. Manual layout complexity caused student <br>SMM teams to burn out quickly.',
+      '<strong>Before:</strong> The previous feed lacked standards: random fonts, inconsistent colors, clashing formats, and no clear hierarchy created visual noise. Manual layout complexity caused student SMM teams to burn out quickly.',
     fmContextP3:
-      '<strong>Goal:</strong> Design a restrained institutional system from scratch <br>free of bureaucratic stiffness, and systematize production so <br>any team designer can assemble a standard post in Figma <br>within 20–30 minutes.',
+      '<strong>Goal:</strong> Design a restrained institutional system from scratch free of bureaucratic stiffness, and systematize production so any team designer can assemble a standard post in Figma within 20–30 minutes.',
     fmContextP4:
-      '<strong>Tone of Voice framework:</strong> <br>Archetype “Modern Chronicler + Student-Friendly Dean’s Office” <br>– inclusive language, active voice, and clear navigation free <br>of legalese or narrow single-department slang.',
+      '<strong>Tone of Voice framework:</strong> Archetype “Modern Chronicler + Student-Friendly Dean’s Office” – inclusive language, active voice, and clear navigation free of bureaucratic jargon or narrow single-department slang.',
     fmSystemHeading: 'VISUAL SYSTEM',
     fmSystemP1:
-      '<strong>Frame &amp; navigation:</strong> A crisp perimeter frame broken by <br>key visual accents; a fixed FSNST badge in the bottom-right <br>corner and a 10-point heraldic star guiding the viewer’s eye.',
+      '<strong>Frame &amp; navigation:</strong> A crisp perimeter frame broken by key visual accents; a fixed FSNST badge in the bottom-right corner and a 10-point heraldic star guiding the viewer’s eye.',
     fmSystemP2:
-      '<strong>Single-family typography:</strong> Exclusively <span class="fm-kyiv-sample">Kyiv Type Sans</span> <br>with no extraneous fonts – hierarchy relies on scale, <br>weight, and contrast across three core colors <br>(deep academic navy, paper off-white, ochre yellow).',
+      '<strong>Single-family typography:</strong> Exclusively <span class="fm-kyiv-sample">Kyiv Type Sans</span> with no extraneous fonts – hierarchy relies on scale, weight, and contrast across three core colors (deep academic navy, paper off-white, ochre yellow).',
     fmSystemP3:
-      '<strong>Imagery logic:</strong> Clear split by event type – real photos <br>for personal occasions (lectures, awards) and historical <br>figures (curated Figma library) for general <br>announcements.',
+      '<strong>Imagery logic:</strong> Clear split by event type – real photos for personal occasions (lectures, awards) and historical figures (curated Figma library) for general announcements.',
     fmSystemP4:
-      '<strong>AI Hygiene:</strong> Strict ban on generative AI illustrations; <br>AI tools are permitted strictly for technical retouching and <br>edge restoration of real photographs and archival scans.',
+      '<strong>AI Hygiene:</strong> Strict ban on generative AI illustrations; AI tools are permitted solely for technical retouching and edge restoration of real photographs and archival scans.',
 
     // Kontsentrat Case Study Modal
     kmHeroDesc:
-      '<p>Packaging design &amp; visual identity. <br>Packaging concept for natural fruit chips <br>tailored for a Gen Z audience.</p><p>The identity is built on a controlled <br>visual clash of raw kraft and punk, <br>designed to break through the “banner <br>blindness” of healthy snack shelves.</p>',
+      '<p>Packaging design &amp; visual identity. Packaging concept for natural fruit chips tailored for a Gen Z audience.</p><p>The identity is built on a controlled visual clash of raw kraft and punk, designed to break through the “banner blindness” of healthy snack shelves.</p>',
     kmHeroRole:
-      '<strong>Role:</strong> Graphic Designer <br>(strategy, packaging design, vector illustration, prepress layout)',
+      '<strong>Role:</strong> Graphic Designer (strategy, packaging design, vector illustration, prepress layout)',
     kmHeroConcept: 'Concept · 2026',
     km01Heading: '1. CONTEXT & PROBLEM',
     km01P1:
-      '<strong>Problem:</strong> Healthy snacks on retail shelves almost <br>always default to sterile eco-minimalism. <br>For Gen Z, this creates “banner blindness”: <br>the product reads like a dull dietary supplement <br>rather than a desirable impulse buy.',
+      '<strong>Problem:</strong> Healthy snacks on retail shelves almost always default to sterile eco-minimalism. For Gen Z, this creates “banner blindness”: the product reads like a dull dietary supplement rather than a desirable impulse buy.',
     km01P2:
-      '<strong>Goal:</strong> Turn fruit chips from a <br>“healthy habit” into a bold social <br>accessory while keeping the authentic <br>feel of natural ingredients.',
+      '<strong>Goal:</strong> Turn fruit chips from a “healthy habit” into a bold social accessory while keeping the authentic feel of natural ingredients.',
     km02Heading: '2. VISUAL SYSTEM',
     km02Copy:
-      '<strong>Controlled visual clash:</strong> <br>The system collides tactile raw <br>kraft paper with neon punk <br>aesthetics (the principle of <br>aposematism – a vivid warning <br>signal impossible to ignore <br>on the shelf).',
+      '<strong>Controlled visual clash:</strong> The system collides tactile raw kraft paper with neon punk aesthetics (the principle of aposematism – a vivid warning signal impossible to ignore on the shelf).',
     km02Fonts: 'Fonts: <strong class="km-02__akt">Akt</strong>',
     km02Palette: 'Color palette:',
     km02Kraft: 'KRAFT',
     km03Heading: '3. FLAVOR LINEUP',
     km03Copy:
-      '<strong>System scalability:</strong> <br>A unified compositional grid and locked <br>typography anchor brand recognition, <br>while shifting illustrations and neon <br>accents differentiate flavors instantly.',
+      '<strong>System scalability:</strong> A unified compositional grid and locked typography anchor brand recognition, while shifting illustrations and neon accents differentiate flavors instantly.',
     km04Heading: '4. TECHNICAL LAYOUT',
     km04Copy:
-      '<strong>Print discipline:</strong> The back of the pouch <br>is engineered for crisp micro-typography <br>readability on kraft stock: structured <br>ingredients hierarchy, nutrition table <br>(GDA), and regulatory compliance marks.',
+      '<strong>Print discipline:</strong> The back of the pouch is engineered for crisp micro-typography readability on kraft stock: structured ingredients hierarchy, nutrition table (GDA), and regulatory compliance marks.',
     km05Heading: '5. VECTOR ILLUSTRATION',
     km05Copy:
-      '<strong>Custom artwork (Adobe Illustrator):</strong> <br>Instead of stock fruit photography, I crafted a high-contrast series of <br>grain-textured vector illustrations that work seamlessly on packaging <br>and double as standalone assets for merch and social media.',
+      '<strong>Custom artwork (Adobe Illustrator):</strong> Instead of stock fruit photography, I crafted a high-contrast series of grain-textured vector illustrations that work seamlessly on packaging and double as standalone assets for merch and social media.',
     km06Heading: '6. PRODUCT',
     km06Copy:
-      '<strong>Social context:</strong> <br>In real life, the packaging acts <br>as a visual identity marker – <br>high-contrast, tactile, and <br>instantly recognizable well <br>beyond the supermarket <br>aisle.',
+      '<strong>Social context:</strong> In real life, the packaging acts as a visual identity marker – high-contrast, tactile, and instantly recognizable well beyond the supermarket aisle.',
   },
+};
+
+const ALT_TRANSLATIONS_EN = {
+  'Логотип': 'Logo',
+  'Станіслава Литвиненко — портрет 1': 'Stanislava Lytvynenko — portrait 1',
+  'Станіслава Литвиненко — портрет 2': 'Stanislava Lytvynenko — portrait 2',
+  'Станіслава Литвиненко — портрет 3': 'Stanislava Lytvynenko — portrait 3',
+  'Допис: Життя змінюють найближчі': 'Post: Closest people change lives',
+  'Допис: Енергія початку': 'Post: The energy of beginnings',
+  'Допис: Що робить пропаганда': 'Post: What propaganda does',
+  'Допис: Поява соціології': 'Post: The origins of sociology',
+  'Допис: Мистецтво відводити очі': 'Post: The art of looking away',
+  'Допис: Як здатні змінитися цінності під час війни?': 'Post: How can values shift during wartime?',
+  'Допис: Як пережити сесію?!': 'Post: How to survive finals?!',
+  'Допис: Попереписувались з соціологами': 'Post: Texting with sociologists',
+  'Допис: Чому ми не реагуємо на катастрофи': 'Post: Why we fail to react to disasters',
+  'Допис: Чому диплом програє гаманцю?': 'Post: Why does a degree lose to a paycheck?',
+  'Допис: Отримання «Оскару» про талант чи не тільки?': 'Post: Is winning an Oscar only about talent?',
+  'Допис: Скільки важить один «лайк»?': 'Post: How much does a single like weigh?',
+  'Староакадемічний корпус НаУКМА': 'Old Academic Building of Kyiv-Mohyla Academy',
+  'Григорій Сковорода — колаж ФСНСТ НаУКМА': 'Hryhorii Skovoroda — FSNST NaUKMA collage',
+  'Логотип ФСНСТ': 'FSNST logo',
+  'kontsentrat': 'kontsentrat logo',
+  'Пакування натуральних полуничних чипсів kontsentrat': 'kontsentrat natural strawberry chips packaging',
+  'Станіслава Литвиненко': 'Stanislava Lytvynenko portrait',
+  'Логотип Станіслави Литвиненко': 'Stanislava Lytvynenko logo',
+  'Життя змінюють найближчі': 'Closest people change lives',
+  'Енергія початку': 'The energy of beginnings',
+  'Що робить пропаганда': 'What propaganda does',
+  'Поява соціології': 'The origins of sociology',
+  'Мистецтво відводити очі': 'The art of looking away',
+  'Як здатні змінитися цінності під час війни?': 'How can values shift during wartime?',
+  'Як пережити сесію?!': 'How to survive finals?!',
+  'Попереписувались з соціологами': 'Texting with sociologists',
+  'Чому ми не реагуємо на катастрофи': 'Why we fail to react to disasters',
+  'Стара сторінка кафедри соціології до редизайну': 'Sociology Department Instagram feed before redesign',
+  'Логотип Кафедри соціології': 'Sociology Department logo',
+  'Палітра кольорів: #03122E, #F2F5FF, #56202D, #DE9945': 'Color palette: #03122E, #F2F5FF, #56202D, #DE9945',
+  'Приклад слайдів каруселі візуальної системи': 'Visual system carousel slide examples',
+  'Інституційні новини': 'Institutional news format example',
+  'Наукпоп і дослідження': 'Research and explainer format example',
+  'Залучення аудиторії': 'Audience engagement format example',
+  'Слайд 1: Як здатні змінитися цінності під час війни?': 'Slide 1: How can values shift during wartime?',
+  'Слайд 2: Ціннісне ядро лишається стабільним': 'Slide 2: Core values remain stable',
+  'Слайд 3: Безпека чи свобода?': 'Slide 3: Security or freedom?',
+  'Слайд 4: Червоні лінії': 'Slide 4: Red lines',
+  'Слайд 5: Поступка в обмін на фінанси': 'Slide 5: Concessions in exchange for funding',
+  'Слайд 6: Україна — це я': 'Slide 6: Ukraine is me',
+  'Слайд 7: Від єдності — до готовності діяти': 'Slide 7: From unity to readiness to act',
+  'Слайд 8: Про автора дослідження': 'Slide 8: About the study author',
+  'Приклади чергування темних і світлих слайдів у каруселях': 'Examples of alternating dark and light carousel slides',
+  'Інстаграм-сторінка Кафедри соціології НаУКМА після редизайну': 'NaUKMA Sociology Department Instagram feed after redesign',
+  'Статистика переглядів і читачів за 90 днів': '90-day views and follower growth statistics',
+  'Топ дописів за вподобаннями': 'Top posts by likes',
+  'Світлий сертифікат переможниці конкурсу': 'Light award certificate design',
+  'Темний сертифікат переможниці конкурсу': 'Dark award certificate design',
+  'Стікерпак Кафедри соціології НаУКМА': 'NaUKMA Sociology Department sticker pack',
+  'Допис: Могилянці 411 років! З Днем Академії!': 'Post: Kyiv-Mohyla Academy turns 411! Happy Academy Day!',
+  'Допис ФСНСТ НаУКМА': 'FSNST NaUKMA post',
+  'Допис: 17 листопада — З Міжнародним днем студентства!': 'Post: November 17 — Happy International Students’ Day!',
+  'Допис: Зроби навчання ще краще!': 'Post: Make your studies even better!',
+  'Допис: Дякуємо — День Збройних Сил України': 'Post: Thank you — Armed Forces of Ukraine Day',
+  'Допис: Корупція бісить? Як громадянам її відстежувати?': 'Post: Frustrated by corruption? How citizens can track it',
+  'Попередня стрічка ФСНСТ до редизайну': 'Previous FSNST feed before redesign',
+  'Приклад допису візуальної системи ФСНСТ НаУКМА': 'FSNST NaUKMA visual system sample post',
+  'Кольорова палітра системи: #062159, #F2F5FF, #F5B012': 'System color palette: #062159, #F2F5FF, #F5B012',
+  'Наліпка полуниця': 'Strawberry sticker',
+  'Конкурентне оточення на полиці супермаркету': 'Competitive healthy snack shelf environment',
+  'Наліпка листочок': 'Leaf sticker',
+  'Наліпка скибка яблука': 'Apple slice sticker',
+  'Тиснення логотипу kontsentrat на темно-зеленій фактурі': 'kontsentrat logo print on dark green texture',
+  'Наліпка яблуко': 'Apple sticker',
+  'Наліпка половинка яблука': 'Half apple sticker',
+  'Лінійка пакувань kontsentrat: бананові, полуничні та яблучні чипси': 'kontsentrat packaging lineup: banana, strawberry, and apple chips',
+  'Зворот пакування яблучних чипсів із таблицею харчової цінності та штрихкодом': 'Back of apple chips pouch with nutrition table and barcode',
+  'Макрозйомка друку логотипу kontsentrat на крафтовому папері': 'Macro shot of kontsentrat logo printed on kraft paper',
+  'Пакування kontsentrat у міському середовищі': 'kontsentrat packaging in an urban lifestyle setting',
+  'Серія постерів із кастомними векторними ілюстраціями фруктів': 'Poster series featuring custom vector fruit illustrations',
+  'Наліпка бананова скибка': 'Banana slice sticker',
+  'Наліпка банан': 'Banana sticker',
+  'Усі три смаки kontsentrat поруч': 'All three kontsentrat flavors side by side',
+  'Великий план пакування бананових чипсів kontsentrat': 'Close-up of kontsentrat banana chips packaging',
+  'Полуничні чипси kontsentrat': 'kontsentrat strawberry chips',
+  'Деталь логотипу на пакуванні': 'Packaging logo detail',
+  "Яблучні чипси kontsentrat на дерев'яній поверхні": 'kontsentrat apple chips on a wooden surface',
+  'Бананові чипси kontsentrat': 'kontsentrat banana chips',
+  'Розсипані яблучні чипси та пакування kontsentrat': 'Scattered apple chips and kontsentrat pouches',
 };
 
 let roleTypingTimer = null;
@@ -365,9 +490,30 @@ function animateRoleTyping(el, text, startDelay = 520) {
   roleTypingTimer = setTimeout(typeNext, startDelay);
 }
 
-function setLanguage(lang) {
+function getSavedLanguage() {
+  try {
+    const saved = window.localStorage.getItem('portfolio-lang');
+    return saved === 'en' || saved === 'uk' ? saved : 'uk';
+  } catch {
+    return 'uk';
+  }
+}
+
+function saveLanguage(lang) {
+  try {
+    window.localStorage.setItem('portfolio-lang', lang);
+  } catch {
+    // Storage unavailable (private mode / blocked)
+  }
+}
+
+function setLanguage(lang, { persist = true } = {}) {
   const dict = TRANSLATIONS[lang];
   if (!dict) return;
+
+  if (persist) {
+    saveLanguage(lang);
+  }
 
   stopRoleTyping();
   document.documentElement.lang = lang;
@@ -396,6 +542,22 @@ function setLanguage(lang) {
     if (dict[key] !== undefined) {
       el.setAttribute('aria-label', dict[key]);
     }
+  });
+
+  document.querySelectorAll('img[alt]').forEach((img) => {
+    if (img.dataset.altUk === undefined) {
+      const currentAlt = img.getAttribute('alt');
+      if (!currentAlt) return;
+      img.dataset.altUk = currentAlt;
+    }
+    const ukAlt = img.dataset.altUk;
+    img.alt = lang === 'en' ? (ALT_TRANSLATIONS_EN[ukAlt] || ukAlt) : ukAlt;
+  });
+
+  document.querySelectorAll('.km-peel-stage[data-sticker-uk]').forEach((stage) => {
+    const ukAlt = stage.dataset.stickerUk;
+    const label = lang === 'en' ? (ALT_TRANSLATIONS_EN[ukAlt] || ukAlt) : ukAlt;
+    stage.setAttribute('aria-label', `${dict.peelPrefix}: ${label}`);
   });
 
   const quoteEl = document.querySelector('.hero__quote');
@@ -829,7 +991,10 @@ function initKontsModalStickers(modal) {
 
   stickers.forEach((origImg) => {
     const src = origImg.getAttribute('src') || origImg.dataset.src;
-    const alt = origImg.getAttribute('alt') || 'Наліпка';
+    const ukAlt = origImg.dataset.altUk || origImg.getAttribute('alt') || 'Наліпка';
+    const currentLang = document.documentElement.lang === 'en' ? 'en' : 'uk';
+    const displayAlt = currentLang === 'en' ? (ALT_TRANSLATIONS_EN[ukAlt] || ukAlt) : ukAlt;
+    const peelPrefix = TRANSLATIONS[currentLang]?.peelPrefix || 'Відклеїти';
     const computed = window.getComputedStyle(origImg);
     const w = origImg.offsetWidth || parseFloat(computed.width) || Number(origImg.getAttribute('width')) || 100;
     const h = origImg.offsetHeight || parseFloat(computed.height) || Number(origImg.getAttribute('height')) || 100;
@@ -842,9 +1007,10 @@ function initKontsModalStickers(modal) {
     const stage = document.createElement('div');
     const keepClasses = Array.from(origImg.classList).filter((c) => c !== 'km-sticker');
     stage.className = ['km-peel-stage', ...keepClasses].join(' ');
+    stage.dataset.stickerUk = ukAlt;
     stage.setAttribute('role', 'button');
     stage.setAttribute('tabindex', '0');
-    stage.setAttribute('aria-label', `Відклеїти: ${alt}`);
+    stage.setAttribute('aria-label', `${peelPrefix}: ${displayAlt}`);
     stage.setAttribute('aria-pressed', 'false');
 
     const rot = document.createElement('div');
@@ -1023,9 +1189,42 @@ function initKontsModalStickers(modal) {
   });
 }
 
+const VALID_CASES = new Set(['kafedra', 'fsnst', 'kontsentrat']);
+
+function getCaseIdFromHash(hash = window.location.hash) {
+  const match = String(hash || '').match(/^#case-([a-z0-9-]+)$/i);
+  if (!match) return null;
+  const id = match[1].toLowerCase();
+  return VALID_CASES.has(id) ? id : null;
+}
+
 function initCaseModals() {
   let activeModal = null;
   let lastTrigger = null;
+
+  const updateModalProgress = (modal) => {
+    if (!modal) return;
+    const bar = modal.querySelector('[data-modal-progress]');
+    if (!bar) return;
+    const maxScroll = modal.scrollHeight - modal.clientHeight;
+    const ratio = maxScroll > 0 ? Math.min(Math.max(modal.scrollTop / maxScroll, 0), 1) : 0;
+    bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+  };
+
+  const syncHash = (caseId, { replace = false } = {}) => {
+    const targetHash = caseId ? `#case-${caseId}` : '';
+    if (window.location.hash === targetHash) return;
+    const nextUrl = targetHash || `${window.location.pathname}${window.location.search}`;
+    try {
+      if (replace) {
+        window.history.replaceState(null, '', nextUrl);
+      } else {
+        window.history.pushState(null, '', nextUrl);
+      }
+    } catch {
+      // History API restricted
+    }
+  };
 
   const hydrateModalImages = (modal, limit = Infinity) => {
     if (!modal) return;
@@ -1044,13 +1243,22 @@ function initCaseModals() {
     }
   };
 
-  const openModal = (caseId, triggerEl) => {
+  const openModal = (caseId, triggerEl, { updateHistory = true, replaceHistory = false } = {}) => {
     const modal = document.querySelector(`[data-case-modal="${caseId}"]`);
     if (!modal) return;
 
+    const wasOpen = Boolean(activeModal);
+    if (activeModal && activeModal !== modal) {
+      activeModal.hidden = true;
+    }
+
     hydrateModalImages(modal);
 
-    lastTrigger = triggerEl || document.activeElement;
+    if (triggerEl !== undefined) {
+      lastTrigger = triggerEl;
+    } else if (!lastTrigger) {
+      lastTrigger = document.activeElement;
+    }
     activeModal = modal;
     modal.hidden = false;
     modal.scrollTop = 0;
@@ -1060,17 +1268,27 @@ function initCaseModals() {
       initKontsModalStickers(modal);
     }
 
+    requestAnimationFrame(() => updateModalProgress(modal));
+
+    if (updateHistory) {
+      syncHash(caseId, { replace: replaceHistory || wasOpen });
+    }
+
     const closeBtn = modal.querySelector('.case-modal__close');
     if (closeBtn) {
       closeBtn.focus({ preventScroll: true });
     }
   };
 
-  const closeModal = () => {
+  const closeModal = ({ updateHistory = true } = {}) => {
     if (!activeModal) return;
     activeModal.hidden = true;
     document.body.classList.remove('is-modal-open');
     activeModal = null;
+
+    if (updateHistory && getCaseIdFromHash()) {
+      syncHash(null, { replace: true });
+    }
 
     if (lastTrigger && typeof lastTrigger.focus === 'function') {
       lastTrigger.focus({ preventScroll: true });
@@ -1092,15 +1310,140 @@ function initCaseModals() {
     });
   });
 
-  document.querySelectorAll('[data-case-modal]').forEach((modal) => {
-    modal.querySelectorAll('[data-close-modal]').forEach((closer) => {
-      closer.addEventListener('click', closeModal);
+  document.querySelectorAll('[data-next-case]').forEach((nextBtn) => {
+    const prewarmNext = () => {
+      const nextId = nextBtn.getAttribute('data-next-case');
+      const modal = document.querySelector(`[data-case-modal="${nextId}"]`);
+      hydrateModalImages(modal, 12);
+    };
+    nextBtn.addEventListener('pointerenter', prewarmNext, { once: true });
+    nextBtn.addEventListener('focus', prewarmNext, { once: true });
+    nextBtn.addEventListener('click', (event) => {
+      event.preventDefault();
+      const nextId = nextBtn.getAttribute('data-next-case');
+      openModal(nextId, undefined, { replaceHistory: true });
     });
   });
 
+  document.querySelectorAll('[data-case-modal]').forEach((modal) => {
+    modal.addEventListener('scroll', () => updateModalProgress(modal), { passive: true });
+    modal.querySelectorAll('[data-close-modal]').forEach((closer) => {
+      closer.addEventListener('click', () => closeModal());
+    });
+  });
+
+  window.addEventListener('resize', () => {
+    if (activeModal) updateModalProgress(activeModal);
+  });
+
+  const handleHashNavigation = () => {
+    const hashCase = getCaseIdFromHash();
+    if (hashCase) {
+      if (!activeModal || activeModal.getAttribute('data-case-modal') !== hashCase) {
+        openModal(hashCase, null, { updateHistory: false });
+      }
+    } else if (activeModal) {
+      closeModal({ updateHistory: false });
+    }
+  };
+
+  window.addEventListener('hashchange', handleHashNavigation);
+  window.addEventListener('popstate', handleHashNavigation);
+
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && activeModal) {
+    if (event.key !== 'Escape') return;
+    const lightbox = document.querySelector('[data-lightbox]');
+    if (lightbox && !lightbox.hidden) return;
+    if (activeModal) {
       closeModal();
+    }
+  });
+
+  // Open directly if URL already has #case-kafedra / #case-fsnst / #case-kontsentrat
+  const initialCase = getCaseIdFromHash();
+  if (initialCase) {
+    openModal(initialCase, null, { updateHistory: false });
+  }
+}
+
+function initImageLightbox() {
+  const lightbox = document.querySelector('[data-lightbox]');
+  if (!lightbox) return;
+
+  const imgEl = lightbox.querySelector('[data-lightbox-img]');
+  const captionEl = lightbox.querySelector('[data-lightbox-caption]');
+  const closeBtn = lightbox.querySelector('.lightbox__close');
+  let lastFocused = null;
+
+  const ZOOMABLE_SELECTORS = [
+    '.kaf-hero__feed img',
+    '.kaf-01__old-feed',
+    '.kaf-02__carousel',
+    '.kaf-03__card img',
+    '.kaf-04__slide',
+    '.kaf-05__visual img',
+    '.kaf-06__phone',
+    '.kaf-07__screens img',
+    '.kaf-08__cert',
+    '.kaf-09__stickers',
+    '.fm-hero__tile img',
+    '.fm-context__old-feed',
+    '.fm-system__poster',
+    '.km-hero__media img',
+    '.km-01__shelf',
+    '.km-02__bg',
+    '.km-03__right img',
+    '.km-04__left img',
+    '.km-04__photo img',
+    '.km-05__guy img',
+    '.km-05__posters img',
+    '.km-06__inset img',
+    '.km-06__center img',
+    '.km-06__cell',
+  ].join(', ');
+
+  const openLightbox = (sourceImg) => {
+    const src = sourceImg.currentSrc || sourceImg.getAttribute('src') || sourceImg.dataset.src;
+    if (!src) return;
+    lastFocused = document.activeElement;
+    imgEl.src = src;
+    const altText = sourceImg.getAttribute('alt') || '';
+    imgEl.alt = altText;
+    captionEl.textContent = altText;
+    captionEl.hidden = !altText;
+    lightbox.hidden = false;
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
+  };
+
+  const closeLightbox = () => {
+    if (lightbox.hidden) return;
+    lightbox.hidden = true;
+    imgEl.removeAttribute('src');
+    if (lastFocused && typeof lastFocused.focus === 'function') {
+      lastFocused.focus({ preventScroll: true });
+    }
+    lastFocused = null;
+  };
+
+  document.querySelectorAll(ZOOMABLE_SELECTORS).forEach((img) => {
+    img.setAttribute('data-lightbox-trigger', '');
+    img.addEventListener('click', (event) => {
+      // Ignore click right after horizontal drag scroll
+      const hscroll = img.closest('[data-hscroll]');
+      if (hscroll && hscroll.classList.contains('is-dragging')) return;
+      event.stopPropagation();
+      openLightbox(img);
+    });
+  });
+
+  lightbox.querySelectorAll('[data-lightbox-close]').forEach((closer) => {
+    closer.addEventListener('click', closeLightbox);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !lightbox.hidden) {
+      event.stopImmediatePropagation();
+      closeLightbox();
     }
   });
 }
@@ -1171,18 +1514,75 @@ function initHorizontalCarousels() {
   });
 }
 
+function initCopyEmail() {
+  const buttons = document.querySelectorAll('[data-copy-email]');
+  if (!buttons.length) return;
+
+  const copyText = async (text) => {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch {
+        // Fallback below
+      }
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      return true;
+    } catch {
+      return false;
+    } finally {
+      document.body.removeChild(ta);
+    }
+  };
+
+  buttons.forEach((btn) => {
+    let resetTimer = null;
+    btn.addEventListener('click', async () => {
+      const email = btn.getAttribute('data-copy-email');
+      if (!email) return;
+      await copyText(email);
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'uk';
+      const copiedLabel = TRANSLATIONS[lang]?.emailCopied || 'Скопійовано ✓';
+      btn.textContent = copiedLabel;
+      btn.classList.add('is-copied');
+      if (resetTimer) clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => {
+        btn.textContent = email;
+        btn.classList.remove('is-copied');
+        resetTimer = null;
+      }, 1800);
+    });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+  const savedLang = getSavedLanguage();
+  if (savedLang !== 'uk') {
+    setLanguage(savedLang, { persist: false });
+  }
+
   const roleEl = document.querySelector('.hero__role');
   if (roleEl) {
-    animateRoleTyping(roleEl, TRANSLATIONS.uk.heroRole, 520);
+    animateRoleTyping(roleEl, TRANSLATIONS[savedLang].heroRole, 520);
   }
 
   initAutoScrollFeed();
   initSkovorodaEscape();
   initBananaSticker();
   initAboutPhotoReactions();
+  initImageLightbox();
   initCaseModals();
   initHorizontalCarousels();
+  initCopyEmail();
 
   document.querySelectorAll('.lang-switch__btn').forEach((btn) => {
     btn.addEventListener('click', () => {
