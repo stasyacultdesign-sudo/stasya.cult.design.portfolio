@@ -14,7 +14,7 @@
   <link rel="preload" as="image" href="assets/main/photos/hero-2.webp" fetchpriority="high">
   <link rel="preload" as="image" href="assets/main/photos/hero-3.webp" fetchpriority="high">
   <link rel="preload" as="image" href="assets/main/photos/hero-1.webp" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261222-4">
 </head>
 <body>
   <section class="hero" id="top">
@@ -626,7 +626,40 @@
         </div>
       </div>
 
-      <p class="about__farewell" data-i18n="aboutFarewell">ДО ЗУСТРІЧі!</p>
+      <div class="about__farewell-wrap" data-farewell-wrap>
+        <svg class="farewell-slime__defs" width="0" height="0" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="farewell-slime-goo" x="-25%" y="-40%" width="150%" height="180%" color-interpolation-filters="sRGB">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="20" result="blur1" />
+              <feColorMatrix
+                in="blur1"
+                mode="matrix"
+                values="1 0 0 0 0
+                        0 1 0 0 0
+                        0 0 1 0 0
+                        0 0 0 22 -8"
+                result="goo"
+              />
+              <feGaussianBlur in="goo" stdDeviation="14" result="softGoo" />
+            </filter>
+          </defs>
+        </svg>
+
+        <p class="about__farewell" data-i18n="aboutFarewell">ДО ЗУСТРІЧі!</p>
+
+        <div class="about__farewell-slime" aria-hidden="true">
+          <div class="farewell-slime__goo" data-farewell-goo>
+            <span class="slime-blob slime-blob--lime"></span>
+            <span class="slime-blob slime-blob--lime slime-blob--sm"></span>
+            <span class="slime-blob slime-blob--pink"></span>
+            <span class="slime-blob slime-blob--pink slime-blob--sm"></span>
+            <span class="slime-blob slime-blob--orange"></span>
+            <span class="slime-blob slime-blob--orange slime-blob--sm"></span>
+            <span class="slime-blob slime-blob--forest"></span>
+            <span class="slime-blob slime-blob--forest slime-blob--sm"></span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -2168,6 +2201,6 @@
     </figure>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261222-4"></script>
 </body>
 </html>

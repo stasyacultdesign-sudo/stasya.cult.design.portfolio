@@ -1564,6 +1564,232 @@ function initCopyEmail() {
   });
 }
 
+function initFarewellLights() {
+  const wrap = document.querySelector('[data-farewell-wrap]');
+  const goo = document.querySelector('[data-farewell-goo]');
+  if (!wrap || !goo) return;
+
+  const blobEls = Array.from(goo.querySelectorAll('.slime-blob'));
+  if (!blobEls.length) return;
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  // 8 liquid metaball blobs (2 per color: lime, pink, orange, dark-green)
+  // Closely paired blobs stretch bridges and merge into each other via the SVG goo filter
+  const configs = [
+    { x: 0.16, y: 0.52, lerp: 0.13, ox: -0.045, oy: -0.06, phase: 0.0, speed: 0.72, idleX: 0.18, idleAmp: 0.12 },
+    { x: 0.21, y: 0.44, lerp: 0.085, ox: -0.015, oy: 0.11, phase: 0.9, speed: 0.88, idleX: 0.24, idleAmp: 0.14 },
+    { x: 0.40, y: 0.48, lerp: 0.105, ox: 0.035, oy: 0.07, phase: 1.8, speed: 0.68, idleX: 0.42, idleAmp: 0.13 },
+    { x: 0.45, y: 0.56, lerp: 0.068, ox: 0.012, oy: -0.10, phase: 2.6, speed: 0.82, idleX: 0.47, idleAmp: 0.15 },
+    { x: 0.63, y: 0.54, lerp: 0.082, ox: -0.025, oy: 0.12, phase: 3.4, speed: 0.62, idleX: 0.64, idleAmp: 0.13 },
+    { x: 0.68, y: 0.45, lerp: 0.055, ox: 0.048, oy: -0.05, phase: 4.2, speed: 0.78, idleX: 0.69, idleAmp: 0.14 },
+    { x: 0.84, y: 0.48, lerp: 0.065, ox: 0.065, oy: -0.08, phase: 5.0, speed: 0.56, idleX: 0.84, idleAmp: 0.11 },
+    { x: 0.79, y: 0.58, lerp: 0.046, ox: -0.055, oy: 0.09, phase: 5.8, speed: 0.70, idleX: 0.78, idleAmp: 0.12 },
+  ];
+
+  const blobs = blobEls.map((el, i) => ({
+    el,
+    vx: 0,
+    vy: 0,
+    burstScale: 1,
+    ...(configs[i] || configs[0]),
+  }));
+
+  const positionStatic = () => {
+    const w = goo.clientWidth || wrap.clientWidth || 1200;
+    const h = goo.clientHeight || wrap.clientHeight || 220;
+    blobs.forEach((b) => {
+      b.el.style.transform = `translate3d(${(b.x * w).toFixed(1)}px, ${(b.y * h).toFixed(1)}px, 0) translate(-50%, -50%)`;
+    });
+  };
+
+  positionStatic();
+  if (reducedMotion.matches) return;
+
+  let pointerActive = false;
+  let pointerX = 0.5;
+  let pointerY = 0.5;
+  let pointerTimeout = null;
+  let isPressed = false;
+  let pressCharge = 0;
+  let burstCooldown = 0;
+  let isVisible = true;
+  let rafId = null;
+
+  const isNearFarewell = (clientY) => {
+    const rect = wrap.getBoundingClientRect();
+    if (!rect.width || !rect.height) return false;
+    const verticalDist =
+      clientY < rect.top ? rect.top - clientY : clientY > rect.bottom ? clientY - rect.bottom : 0;
+    return verticalDist <= 340;
+  };
+
+  const updatePointer = (clientX, clientY, { force = false } = {}) => {
+    const rect = wrap.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    if (!force && !isNearFarewell(clientY)) {
+      if (!isPressed) pointerActive = false;
+      return;
+    }
+    pointerActive = true;
+    pointerX = Math.min(Math.max((clientX - rect.left) / rect.width, -0.04), 1.04);
+    pointerY = Math.min(Math.max((clientY - rect.top) / rect.height, -0.1), 1.1);
+
+    if (pointerTimeout) clearTimeout(pointerTimeout);
+    if (!isPressed) {
+      pointerTimeout = setTimeout(() => {
+        if (!isPressed) pointerActive = false;
+      }, 3200);
+    }
+  };
+
+  const releaseBurst = () => {
+    if (!isPressed) return;
+    isPressed = false;
+
+    const power = 0.65 + pressCharge * 0.9;
+    pressCharge = 0;
+    burstCooldown = 26;
+
+    blobs.forEach((b, i) => {
+      // Spread 8 blobs across full 360deg with slight randomness so they explode outward organically
+      const baseAngle = (i / blobs.length) * Math.PI * 2 + (Math.random() - 0.5) * 0.45;
+      const speedX = (0.045 + Math.random() * 0.032) * power;
+      const speedY = (0.14 + Math.random() * 0.1) * power;
+      b.vx = Math.cos(baseAngle) * speedX;
+      b.vy = Math.sin(baseAngle) * speedY;
+      b.burstScale = 1.32 + Math.random() * 0.18;
+    });
+
+    if (pointerTimeout) clearTimeout(pointerTimeout);
+    pointerTimeout = setTimeout(() => {
+      if (!isPressed) pointerActive = false;
+    }, 3200);
+  };
+
+  window.addEventListener(
+    'pointermove',
+    (event) => {
+      if (!isVisible) return;
+      updatePointer(event.clientX, event.clientY, { force: isPressed });
+    },
+    { passive: true }
+  );
+
+  wrap.addEventListener('pointerdown', (event) => {
+    if (event.button !== 0 && event.pointerType === 'mouse') return;
+    isPressed = true;
+    pressCharge = 0.25;
+    burstCooldown = 0;
+    updatePointer(event.clientX, event.clientY, { force: true });
+    if (pointerTimeout) clearTimeout(pointerTimeout);
+  });
+
+  window.addEventListener('pointerup', releaseBurst);
+  window.addEventListener('pointercancel', releaseBurst);
+  window.addEventListener('blur', releaseBurst);
+
+  window.addEventListener('pointerleave', () => {
+    if (!isPressed) pointerActive = false;
+  });
+
+  const tick = (now) => {
+    if (!isVisible) {
+      rafId = null;
+      return;
+    }
+    const t = now * 0.001;
+    const w = goo.clientWidth || wrap.clientWidth || 1200;
+    const h = goo.clientHeight || wrap.clientHeight || 220;
+
+    if (isPressed) {
+      pressCharge = Math.min(pressCharge + 0.028, 1);
+    }
+    if (burstCooldown > 0) {
+      burstCooldown -= 1;
+    }
+
+    blobs.forEach((b, i) => {
+      if (isPressed) {
+        // Pull tightly into the cursor and compress into a pulsing slime core
+        const tightAngle = t * (3.2 + (i % 4) * 0.5) + b.phase;
+        const jitterR = 0.006 * (1 - pressCharge * 0.65);
+        const targetX = pointerX + Math.cos(tightAngle) * jitterR;
+        const targetY = pointerY + Math.sin(tightAngle) * (jitterR * 3.5);
+        b.vx *= 0.65;
+        b.vy *= 0.65;
+        b.x += (targetX - b.x) * 0.22;
+        b.y += (targetY - b.y) * 0.22;
+        const targetCompress = 0.54 - pressCharge * 0.1;
+        b.burstScale += (targetCompress - b.burstScale) * 0.16;
+      } else {
+        // Apply burst momentum with fluid damping
+        b.x += b.vx;
+        b.y += b.vy;
+        b.vx *= 0.89;
+        b.vy *= 0.89;
+
+        // Soft elastic bounce inside text bounds so scattered blobs stay visible in letters
+        if (b.x < 0.02) { b.x = 0.02; b.vx = Math.abs(b.vx) * 0.6; }
+        if (b.x > 0.98) { b.x = 0.98; b.vx = -Math.abs(b.vx) * 0.6; }
+        if (b.y < 0.05) { b.y = 0.05; b.vy = Math.abs(b.vy) * 0.6; }
+        if (b.y > 0.95) { b.y = 0.95; b.vy = -Math.abs(b.vy) * 0.6; }
+
+        let targetX;
+        let targetY;
+        if (pointerActive) {
+          const angle = t * (1.05 + (i % 4) * 0.22) + b.phase;
+          targetX = pointerX + b.ox + Math.cos(angle) * (0.025 + (i % 3) * 0.012);
+          targetY = pointerY + b.oy + Math.sin(angle * 1.25) * (0.14 + (i % 3) * 0.04);
+        } else {
+          targetX = b.idleX + Math.sin(t * b.speed + b.phase) * b.idleAmp;
+          targetY = 0.5 + Math.cos(t * (b.speed * 1.15) + b.phase) * 0.24;
+        }
+
+        // Hold back attraction briefly right after release so the scatter flies freely
+        const attractScale = burstCooldown > 0 ? 0.15 : 1;
+        const factor = (pointerActive ? b.lerp : 0.032) * attractScale;
+        b.x += (targetX - b.x) * factor;
+        b.y += (targetY - b.y) * factor;
+        b.burstScale += (1 - b.burstScale) * 0.11;
+      }
+
+      // Organic squish/stretch + speed-driven elongation during scatter
+      const speedMag = Math.hypot(b.vx * 3.5, b.vy);
+      const sx = (1 + 0.22 * Math.sin(t * 1.2 + b.phase) + speedMag * 0.9) * b.burstScale;
+      const sy = (1 + 0.2 * Math.cos(t * 0.95 + b.phase * 1.3) - speedMag * 0.35) * b.burstScale;
+      const rot = speedMag > 0.03
+        ? (Math.atan2(b.vy, b.vx * 3.5) * 180) / Math.PI
+        : Math.sin(t * 0.7 + b.phase) * 28;
+
+      b.el.style.transform =
+        `translate3d(${(b.x * w).toFixed(1)}px, ${(b.y * h).toFixed(1)}px, 0) ` +
+        `translate(-50%, -50%) rotate(${rot.toFixed(1)}deg) scale(${Math.max(sx, 0.35).toFixed(3)}, ${Math.max(sy, 0.35).toFixed(3)})`;
+    });
+
+    rafId = requestAnimationFrame(tick);
+  };
+
+  const start = () => {
+    if (rafId === null && isVisible) {
+      rafId = requestAnimationFrame(tick);
+    }
+  };
+
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        isVisible = entries[0]?.isIntersecting ?? true;
+        if (isVisible) start();
+      },
+      { rootMargin: '240px 0px' }
+    );
+    io.observe(wrap);
+  }
+
+  start();
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   const savedLang = getSavedLanguage();
   if (savedLang !== 'uk') {
@@ -1583,6 +1809,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCaseModals();
   initHorizontalCarousels();
   initCopyEmail();
+  initFarewellLights();
 
   document.querySelectorAll('.lang-switch__btn').forEach((btn) => {
     btn.addEventListener('click', () => {

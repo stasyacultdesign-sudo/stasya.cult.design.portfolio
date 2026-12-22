@@ -1791,16 +1791,96 @@ html[lang='en'] .case-card__title {
   color: #ff3366;
 }
 
-.about__farewell {
+.about__farewell-wrap {
+  position: relative;
   margin-top: 28px;
   margin-left: -3px;
+  isolation: isolate;
+  mix-blend-mode: multiply;
+  background-color: #ffffff;
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.farewell-slime__defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.about__farewell {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 6px 10px 14px 4px;
   font-family: var(--font-akt);
   font-size: 209px;
   font-weight: 900;
   line-height: 0.94;
   letter-spacing: -0.032em;
-  color: var(--color-bg-dark);
   white-space: nowrap;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.about__farewell-slime {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background-color: var(--color-bg-dark);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.farewell-slime__goo {
+  position: absolute;
+  inset: -40px;
+  filter: url('#farewell-slime-goo');
+  will-change: contents;
+}
+
+.slime-blob {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  transform: translate3d(-50%, -50%, 0);
+  will-change: transform;
+  opacity: 0.95;
+}
+
+.slime-blob--lime {
+  width: clamp(64px, 11vw, 152px);
+  height: clamp(54px, 9.2vw, 128px);
+  background-color: #d4ff00;
+}
+
+.slime-blob--pink {
+  width: clamp(70px, 12vw, 166px);
+  height: clamp(58px, 9.8vw, 138px);
+  background-color: #ff00e5;
+}
+
+.slime-blob--orange {
+  width: clamp(66px, 11.4vw, 158px);
+  height: clamp(56px, 9.5vw, 132px);
+  background-color: #ff7a00;
+}
+
+.slime-blob--forest {
+  width: clamp(78px, 13.5vw, 188px);
+  height: clamp(64px, 11vw, 152px);
+  background-color: #168f45;
+}
+
+.slime-blob--sm {
+  width: clamp(46px, 7.8vw, 108px);
+  height: clamp(40px, 6.8vw, 94px);
 }
 
 html[lang='en'] .about__farewell {
